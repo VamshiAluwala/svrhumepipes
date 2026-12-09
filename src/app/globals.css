@@ -117,14 +117,6 @@
 }
 
 /* Blur-in text, words resolve from a soft blur, staggered via inline delay */
-.blur-in {
-  display: inline-block;
-  animation: blur-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-@keyframes blur-in {
-  /* no opacity:0, the hero H1 is the LCP element; hiding it delays LCP by ~1s */
-  from { filter: blur(4px); transform: translateY(8px); }
-}
 
 /* Spun-cast pipe, cage turns like the mould, motion arcs faster */
 .spin-slow,
@@ -173,7 +165,6 @@
 @media (prefers-reduced-motion: reduce) {
   .btn-shimmer::after,
   .border-beam::before,
-  .blur-in,
   .spin-slow,
   .spin-fast,
   .water-flow,

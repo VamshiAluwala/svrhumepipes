@@ -6,7 +6,7 @@ type Variant = "pipes" | "factory" | "worker" | "concrete" | "drainage" | "custo
 const imageMap: Record<Variant, { src: string; alt: string }> = {
   pipes: { src: "/images/pipes.jpg", alt: "Stack of large RCC hume concrete pipes at SVR stockyard" },
   stack: { src: "/images/Gallary6.jpeg", alt: "Finished RCC hume pipes in the SVR stockyard" },
-  factory: { src: "/images/factory.jpg", alt: "SVR Hume Pipes spun-casting factory in Hyderabad" },
+  factory: { src: "/images/Gallary7.jpeg", alt: "SVR Hume Pipes plant and storage yard at Shamirpet, Hyderabad" },
   worker: { src: "/images/Gallary8.jpeg", alt: "Crane loading RCC hume pipes at the SVR plant" },
   concrete: { src: "/images/Gallary4.jpeg", alt: "Large-diameter RCC hume pipes made by SVR" },
   drainage: { src: "/images/Gallary1.jpeg", alt: "SVR hume pipes dispatched to a drainage site" },

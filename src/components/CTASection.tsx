@@ -16,7 +16,7 @@ export function CTASection() {
           Ready to Ship
         </div>
         <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold mb-5 leading-tight tracking-tightest">
-          Let's build your next project<br />
+          Let&apos;s build your next project{" "}<br />
           <span className="bg-gradient-to-r from-brand-300 to-brand-600 bg-clip-text text-transparent font-medium">together.</span>
         </h2>
         <p className="max-w-2xl mx-auto text-ivory-200/80 text-lg mb-10">

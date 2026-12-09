@@ -13,7 +13,7 @@ export function Footer() {
       <Container className="relative py-12 lg:py-16 grid gap-10 grid-cols-2 lg:grid-cols-[1.3fr_1fr_1.3fr]">
         <div className="col-span-2 lg:col-span-1">
           <div className="flex items-center gap-3 mb-5">
-            <Image src="/images/logo.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl bg-white p-1 object-contain" />
+            <Image src="/images/logo.png" alt="SVR Hume Pipes logo" width={48} height={48} className="h-12 w-12 rounded-xl bg-white p-1 object-contain" />
             <div>
               <div className="font-serif font-bold text-white text-xl leading-tight">
                 Sri Venkateshwara
@@ -55,6 +55,7 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li><Link href="/guides" className="hover:text-brand-400 transition">Guides</Link></li>
             <li><Link href="/gallery" className="hover:text-brand-400 transition">Gallery</Link></li>
             <li><Link href="/contact" className="hover:text-brand-400 transition">Contact Us</Link></li>
             <li><Link href="/te" className="hover:text-brand-400 transition">తెలుగు</Link></li>
@@ -105,9 +106,10 @@ export function Footer() {
               <Link
                 key={l.slug}
                 href={`/hume-pipes/${l.slug}`}
+                title={`Hume pipes in ${l.city}`}
                 className="hover:text-brand-400 transition"
               >
-                Hume Pipes in {l.city}
+                {l.city}
               </Link>
             ))}
           </div>
@@ -118,9 +120,6 @@ export function Footer() {
         <Container className="py-5 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-ivory-200/50">
           <div className="tracking-wider">
             © {new Date().getFullYear()} {site.legalName}. All rights reserved.
-          </div>
-          <div className="tracking-wider text-center md:text-right">
-            Telangana&apos;s trusted RCC hume pipes manufacturer · IS 458:2003 · ISO certified
           </div>
         </Container>
       </div>

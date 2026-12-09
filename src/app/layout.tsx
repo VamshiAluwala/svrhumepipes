@@ -9,6 +9,7 @@ import { JsonLd } from "@/components/JsonLd";
 import {
   organizationSchema,
   localBusinessSchema,
+  founderSchema,
   websiteSchema,
 } from "@/lib/schema";
 import { site } from "@/lib/site";
@@ -87,7 +88,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-screen flex flex-col antialiased bg-ivory-100 text-steel-800 pb-[calc(4.25rem+env(safe-area-inset-bottom))] lg:pb-0">
         <JsonLd
-          data={[organizationSchema(), localBusinessSchema(), websiteSchema()]}
+          data={[organizationSchema(), localBusinessSchema(), founderSchema(), websiteSchema()]}
         />
         <Header />
         <main className="flex-1">{children}</main>

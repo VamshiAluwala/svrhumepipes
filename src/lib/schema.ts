@@ -1,4 +1,5 @@
 import { site } from "./site";
+import { classRanges } from "@/data/products";
 
 const sameAs = [...Object.values(site.social), ...site.profiles];
 
@@ -37,6 +38,7 @@ export function organizationSchema() {
     description: site.description,
     slogan: site.tagline,
     foundingDate: site.founded,
+    founder: { "@id": `${site.url}/#founder` },
     email: site.email,
     telephone: site.phone,
     knowsAbout,
@@ -62,14 +64,30 @@ export function organizationSchema() {
   };
 }
 
+export function founderSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": `${site.url}/#founder`,
+    name: "Srinivas Reddy",
+    jobTitle: "Founder & Managing Director",
+    image: `${site.url}/images/founder3.png`,
+    url: `${site.url}/about`,
+    telephone: site.phone,
+    worksFor: { "@id": `${site.url}/#organization` },
+    knowsAbout: ["RCC hume pipes", "IS 458:2003", "Spun concrete pipe manufacturing"],
+  };
+}
+
 export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${site.url}/#localbusiness`,
     name: site.legalName,
-    alternateName: [site.name, "SVR RCC Hume Pipes"],
-    image: [`${site.url}/og/default.jpg`, `${site.url}/images/factory.jpg`],
+    alternateName: [site.name, "SVR RCC Hume Pipes", "Venkateshwara Hume Pipes"],
+    founder: { "@id": `${site.url}/#founder` },
+    image: [`${site.url}/og/default.jpg`, `${site.url}/images/Gallary7.jpeg`],
     url: site.url,
     telephone: site.phone,
     email: site.email,
@@ -112,13 +130,13 @@ export function localBusinessSchema() {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "RCC Hume Pipes (Spun / Cement Concrete Pipes)",
-      itemListElement: ["NP2", "NP3", "NP4"].map((cls) => ({
+      itemListElement: (Object.keys(classRanges) as (keyof typeof classRanges)[]).map((cls) => ({
         "@type": "Offer",
         itemOffered: {
           "@type": "Product",
           name: `${cls} RCC Hume Pipes`,
           alternateName: [`${cls} RCC Pipes`, `${cls} Spun Pipes`, `${cls} Cement Pipes`],
-          description: `${cls} class spun-cast RCC hume pipes, 150-2200 mm, to IS 458:2003.`,
+          description: `${cls} class spun-cast RCC hume pipes, ${classRanges[cls]}, to IS 458:2003.`,
         },
       })),
     },

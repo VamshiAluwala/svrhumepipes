@@ -97,8 +97,8 @@ export const stats = [
 
 export const homeFaqs = [
   {
-    q: "Who is the best hume pipes manufacturer in Hyderabad?",
-    a: "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) is one of Hyderabad's most trusted RCC hume pipes manufacturers, supplying ISO-certified IS 458:2003 pipes to GHMC, HMDA, HMWSSB, PWD and hundreds of private contractors since 2009.",
+    q: "Who manufactures IS 458 hume pipes in Hyderabad?",
+    a: "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) has manufactured RCC hume pipes to IS 458:2003 since 2009 at its plant in Majeedpur, Shamirpet, north Hyderabad. It makes NP2, NP3 and NP4 pipes from 150 mm to 2200 mm for government departments and private contractors.",
   },
   {
     q: "What types of hume pipes do you manufacture?",
@@ -106,11 +106,15 @@ export const homeFaqs = [
   },
   {
     q: "Do you supply hume pipes across Telangana and Andhra Pradesh?",
-    a: "Yes. From our Hyderabad plant near ECIL we deliver across all districts of Telangana, Andhra Pradesh and Karnataka using our own trailer fleet with hydra-crane unloading.",
+    a: "Yes. From our plant at Majeedpur, Shamirpet (north Hyderabad) we deliver across all districts of Telangana, Andhra Pradesh and Karnataka using our own trailer fleet with hydra-crane unloading.",
+  },
+  {
+    q: "Where can I buy storm water drainage pipes in Telangana?",
+    a: "Buy direct from the manufacturer. SVR Hume Pipes makes RCC storm water drainage pipes (NP2, NP3 and NP4, 150 mm to 2200 mm) at Shamirpet, Hyderabad, and delivers them by trailer to any district in Telangana. Call +91 90145 01596 for a price.",
   },
   {
     q: "How can I get a quotation for hume pipes?",
-    a: "Call +91 99495 19444, WhatsApp, or fill the enquiry form on our contact page. We respond with a quotation within 24 working hours.",
+    a: "Call +91 90145 01596, WhatsApp, or fill the enquiry form on our contact page. We respond with a quotation within 24 working hours.",
   },
   {
     q: "Are your hume pipes quality certified?",

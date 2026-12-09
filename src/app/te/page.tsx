@@ -82,11 +82,8 @@ export default function TeluguPage() {
               ISO 9001 · IS 458:2003
             </div>
             <h1 className="font-serif text-[2.1rem] sm:text-5xl font-bold leading-[1.25] tracking-tight">
-              <span className="blur-in">హైదరాబాద్‌లో RCC హ్యూమ్ పైపులు,</span>{" "}
-              <span
-                className="blur-in bg-gradient-to-r from-brand-300 via-brand-400 to-brand-600 bg-clip-text text-transparent"
-                style={{ animationDelay: "200ms" }}
-              >
+              హైదరాబాద్‌లో RCC హ్యూమ్ పైపులు,{" "}
+              <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-brand-600 bg-clip-text text-transparent">
                 దశాబ్దాలు నిలిచేలా.
               </span>
             </h1>

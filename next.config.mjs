@@ -22,6 +22,16 @@ const nextConfig = {
   },
   async headers() {
     return [
+      // Photos and icons rarely change; let browsers and the CDN keep them for a week.
+      // HTML stays revalidating so a new deploy shows up straight away.
+      {
+        source: "/:path(images|og)/:file*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
+      },
+      {
+        source: "/:file(favicon.ico|favicon.png|apple-touch-icon.png|icon-192.png|icon-512.png)",
+        headers: [{ key: "Cache-Control", value: "public, max-age=604800" }],
+      },
       {
         source: "/(.*)",
         headers: [

@@ -30,12 +30,12 @@ import { site, telLink, whatsappLink } from "@/lib/site";
 import { industries, whyChooseUs, homeFaqs } from "@/data/industries";
 
 // Bump this when the home page content is meaningfully updated (schema dateModified only).
-const LAST_UPDATED = "2026-08-01";
+const LAST_UPDATED = "2026-11-10";
 
 export const metadata: Metadata = buildMetadata({
   title: "Hume Pipes in Hyderabad - RCC, Spun & Cement Pipes",
   description:
-    "Hume pipe manufacturer in Hyderabad: RCC spun & cement pipes, NP2/NP3/NP4, 150-2200 mm, IS 458:2003. 24×7 delivery across Telangana. Call 99495 19444.",
+    "Hume pipe manufacturer in Hyderabad: RCC spun & cement pipes, NP2/NP3/NP4, 150-2200 mm, IS 458:2003. 24×7 delivery across Telangana. Call 90145 01596.",
   path: "/",
   languages: { "en-IN": "/", "te-IN": "/te", "x-default": "/" },
   keywords: [
@@ -43,10 +43,11 @@ export const metadata: Metadata = buildMetadata({
     "hume pipes in hyderabad",
     "rcc pipes hyderabad",
     "top hume pipes manufacturer telangana",
-    "best hume pipes manufacturer hyderabad",
     "np3 hume pipes hyderabad",
     "concrete pipes hyderabad",
     "hume pipes lalgadi malakpet",
+    "hume pipes shamirpet",
+    "hume pipes majeedpur",
   ],
 });
 
@@ -59,7 +60,7 @@ export default function HomePage() {
             path: "/",
             name: "Hume Pipes in Hyderabad - RCC, Spun & Cement Pipes | SVR Hume Pipes",
             description:
-              "Hume pipe manufacturer in Hyderabad: RCC spun & cement pipes, NP2/NP3/NP4, 150-2200 mm, IS 458:2003. 24×7 delivery across Telangana. Call 99495 19444.",
+              "Hume pipe manufacturer in Hyderabad: RCC spun & cement pipes, NP2/NP3/NP4, 150-2200 mm, IS 458:2003. 24×7 delivery across Telangana. Call 90145 01596.",
             dateModified: LAST_UPDATED,
           }),
           breadcrumbSchema([{ name: "Home", path: "/" }]),
@@ -89,16 +90,9 @@ export default function HomePage() {
               </span>
             </div>
             <h1 className="font-serif text-[2.6rem] sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tightest">
-              {["RCC", "Hume", "Pipes", "in", "Hyderabad,"].map((w, i) => (
-                <span key={i} className="blur-in mr-[0.25em]" style={{ animationDelay: `${i * 60}ms` }}>
-                  {w}
-                </span>
-              ))}
+              RCC Hume Pipes in Hyderabad,{" "}
               <br />
-              <span
-                className="blur-in bg-gradient-to-r from-brand-300 via-brand-400 to-brand-600 bg-clip-text text-transparent font-medium"
-                style={{ animationDelay: "360ms" }}
-              >
+              <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-brand-600 bg-clip-text text-transparent font-medium">
                 built to outlast.
               </span>
             </h1>
@@ -215,7 +209,7 @@ export default function HomePage() {
                   ["Product", "RCC hume pipes: NP2, NP3 & NP4 (plain, socket & spigot)"],
                   ["Sizes", "150 mm to 2200 mm diameter"],
                   ["Standard", "IS 458:2003 · ISO 9001 certified"],
-                  ["Plant", "Lalgadi Malakpet, Medchal-Malkajgiri, Hyderabad"],
+                  ["Plant", `${site.address.street}, Hyderabad ${site.address.postalCode}`],
                   ["Delivery", "Own trailer fleet + hydra-crane · open 24×7"],
                   ["Serves", "Telangana, Andhra Pradesh & Karnataka"],
                 ].map(([k, v]) => (
@@ -291,7 +285,7 @@ export default function HomePage() {
                 Sri Venkateshwara Hume Pipes was founded in <strong>2009</strong> with a
                 single vision: manufacture the toughest, most reliable RCC concrete
                 pipes India has ever seen. Fifteen years later, we operate a modern
-                spun-casting facility in Lalgadi Malakpet producing over{" "}
+                spun-casting plant at Majeedpur, Shamirpet producing over{" "}
                 <strong>20,000 pipes annually</strong> across NP2, NP3 and NP4 classes.
               </p>
               <p>

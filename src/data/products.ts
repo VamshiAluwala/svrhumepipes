@@ -26,6 +26,9 @@ export type Product = {
   faqs: { q: string; a: string }[];
 };
 
+// Diameter range we make in each class (matches the NP2/NP3/NP4 table on the home page).
+export const classRanges = { NP2: "150-1200 mm", NP3: "150-2200 mm", NP4: "300-2200 mm" } as const;
+
 const commonSizes: ProductSize[] = [
   { id: "150-2-np3", diameterMM: 150, lengthM: 2, wallThicknessMM: 25, weightKg: 76, class: "NP3" },
   { id: "200-2-np3", diameterMM: 200, lengthM: 2, wallThicknessMM: 30, weightKg: 104, class: "NP3" },
@@ -54,12 +57,8 @@ export const products: Product[] = [
     tagline: "ISO-certified NP2, NP3 and NP4 hume pipes manufactured in Hyderabad",
     description:
       "SVR Hume Pipes manufactures high-strength Reinforced Cement Concrete (RCC) hume pipes conforming to IS 458:2003. Available in NP2, NP3 and NP4 classes with diameters from 150 mm to 2200 mm, our pipes are trusted by municipal corporations, PWD, irrigation departments and infrastructure contractors across Telangana and Andhra Pradesh.",
-    hero: "/products/rcc-hume-pipes/hero.jpg",
-    images: [
-      "/products/rcc-hume-pipes/1.jpg",
-      "/products/rcc-hume-pipes/2.jpg",
-      "/products/rcc-hume-pipes/3.jpg",
-    ],
+    hero: "/images/pipes.jpg",
+    images: ["/images/pipes.jpg", "/images/product-1.jpg", "/images/product-2.jpg", "/images/Gallary4.jpeg"],
     features: [
       "Manufactured to IS 458:2003 specifications",
       "NP2, NP3 and NP4 classes available",
@@ -133,8 +132,8 @@ export const products: Product[] = [
     sizes: commonSizes,
     faqs: [
       {
-        q: "Which is the best RCC hume pipes manufacturer in Hyderabad?",
-        a: "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) is one of the most trusted RCC hume pipes manufacturers in Hyderabad. We supply ISO-certified IS 458:2003 pipes to PWD, HMDA, GHMC, HMWSSB and private contractors across Telangana.",
+        q: "Who makes RCC hume pipes to IS 458:2003 in Hyderabad?",
+        a: "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) manufactures RCC hume pipes to IS 458:2003 at its plant in Majeedpur, Shamirpet, north Hyderabad, and supplies government departments and private contractors across Telangana.",
       },
       {
         q: "What is the difference between NP2, NP3 and NP4 hume pipes?",

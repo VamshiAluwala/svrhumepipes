@@ -11,7 +11,7 @@ import { MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icon
 export const metadata: Metadata = buildMetadata({
   title: "Contact Us - RCC Hume Pipes Enquiry",
   description:
-    "Contact SVR Hume Pipes - Hyderabad's trusted RCC hume pipes manufacturer. Call +91 99495 19444, email srinivasena9999@gmail.com or WhatsApp for instant quotation.",
+    "Contact SVR Hume Pipes, RCC hume pipe manufacturer at Majeedpur, Shamirpet, Hyderabad. Call +91 90145 01596, WhatsApp, or send your sizes for a quote. Directions and plant hours.",
   path: "/contact",
   keywords: ["contact hume pipes hyderabad", "rcc pipes enquiry", "hume pipes phone number hyderabad"],
 });
@@ -107,9 +107,9 @@ export default function ContactPage() {
 
             <div className="space-y-6">
               <div className="rounded-2xl bg-white border border-steel-200 p-6 lg:p-8">
-                <h3 className="font-display text-2xl font-bold text-steel-900 mb-4">
-                  Factory & Office
-                </h3>
+                <h2 className="font-display text-2xl font-bold text-steel-900 mb-4">
+                  Factory &amp; office address
+                </h2>
                 <address className="not-italic text-steel-700 leading-relaxed">
                   <strong>{site.legalName}</strong>
                   <br />
@@ -154,6 +154,52 @@ export default function ContactPage() {
                 </a>
               </div>
             </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* DIRECTIONS + QUOTE CHECKLIST */}
+      <section className="py-12 lg:py-20 bg-white">
+        <Container className="grid gap-10 lg:grid-cols-2">
+          <div>
+            <h2 className="font-display text-2xl font-bold text-steel-900">How to reach the plant</h2>
+            <p className="mt-4 text-steel-700 leading-relaxed">
+              The plant is at {site.address.street}, {site.address.locality}. {site.address.directions}.
+              Search &quot;SVR Hume Pipes&quot; in Google Maps or use the map above, and call{" "}
+              <a href={telLink} className="text-brand-700 font-semibold">{site.phoneDisplay}</a> before you
+              arrive so the right person meets you at the gate.
+            </p>
+            <h3 className="mt-6 font-semibold text-steel-900">Plant hours</h3>
+            <p className="mt-2 text-steel-700">
+              {site.hours.weekdays}. Loading and collection by your own vehicle can be arranged at any time with a call ahead.
+            </p>
+            <h3 className="mt-6 font-semibold text-steel-900">Collecting pipes yourself</h3>
+            <p className="mt-2 text-steel-700 leading-relaxed">
+              Bring a vehicle sized for the load. Pipes above 600 mm are loaded by our crane; check your vehicle&apos;s
+              rated capacity against the weights in our{" "}
+              <a href="/guides/hume-pipe-size-weight-chart" className="text-brand-700 font-semibold">size and weight chart</a>.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-steel-200 bg-ivory-50 p-6 lg:p-8">
+            <h2 className="font-display text-2xl font-bold text-steel-900">What to send for a quick quote</h2>
+            <p className="mt-3 text-steel-700">Send these on WhatsApp or in the form and we can quote a delivered price, usually within 24 working hours:</p>
+            <ol className="mt-4 list-decimal pl-5 space-y-2 text-steel-700">
+              <li>Pipe diameter (internal, in mm)</li>
+              <li>Class: NP2, NP3 or NP4 (or the road type, if you are unsure)</li>
+              <li>Joint type: plain with collars, or socket and spigot</li>
+              <li>Quantity: number of pipes or running metres</li>
+              <li>Site location (a Google Maps pin is best)</li>
+              <li>Whether you need crane unloading at site</li>
+              <li>Any tender or test certificate requirements</li>
+            </ol>
+            <a
+              href={whatsappLink("Hi SVR, quote request. Diameter: , Class: , Joint: , Quantity: , Site location: ")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex items-center gap-2 rounded-lg bg-[#25D366] text-white px-5 py-3 font-semibold"
+            >
+              <WhatsAppIcon className="h-5 w-5" /> Send details on WhatsApp
+            </a>
           </div>
         </Container>
       </section>

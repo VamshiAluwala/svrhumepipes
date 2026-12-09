@@ -1,6 +1,7 @@
 import { site } from "@/lib/site";
 import { locations } from "@/data/locations";
 import { homeFaqs } from "@/data/industries";
+import { guides } from "@/data/guides";
 
 // Plain-text company summary for AI answer engines (llmstxt.org). Not linked from the UI.
 export const dynamic = "force-static";
@@ -28,6 +29,7 @@ ${site.legalName} is a manufacturer of RCC hume pipes in ${site.address.city}, $
 - [Contact](${site.url}/contact): quotation enquiry
 - [తెలుగు](${site.url}/te): Telugu page
 ${locations.map((l) => `- [Hume pipes in ${l.city}](${site.url}/hume-pipes/${l.slug})`).join("\n")}
+${guides.map((g) => `- [${g.title}](${site.url}/guides/${g.slug}): ${g.description}`).join("\n")}
 
 ## FAQ
 ${homeFaqs.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}

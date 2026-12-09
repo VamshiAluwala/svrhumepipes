@@ -94,7 +94,7 @@ export default function AboutPage() {
               <p>
                 Founded in 2009, SVR Hume Pipes has grown from a single-mould workshop
                 into one of Hyderabad's most respected RCC hume pipes manufacturers. Our
-                modern facility near ECIL houses 6 spun-casting bays, a fully-equipped
+                plant at Majeedpur, Shamirpet (north Hyderabad) houses 6 spun-casting bays, a fully-equipped
                 QC lab and dedicated curing tanks.
               </p>
               <p>
