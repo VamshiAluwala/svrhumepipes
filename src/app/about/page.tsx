@@ -13,9 +13,9 @@ import { SpunPipe } from "@/components/SpunPipe";
 import { CheckIcon, EyeIcon, TargetIcon } from "@/components/Icons";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Us - Sri Venkateshwara Hume Pipes",
+  title: "About Us - Hume Pipe Manufacturer Since 2009",
   description:
-    "Learn about SVR Hume Pipes - Hyderabad's leading RCC hume pipes manufacturer since 2009. ISO-quality, ISO-certified pipes with state-of-the-art spun-casting facility.",
+    "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) has made RCC hume pipes at Majeedpur, Shamirpet since 2009. ISO 9001 certified, in-house testing, supplying contractors across Telangana.",
   path: "/about",
   keywords: ["about svr hume pipes", "hume pipes company hyderabad", "rcc pipe manufacturer telangana"],
 });

@@ -2,6 +2,8 @@ export type Location = {
   slug: string;
   city: string;
   district: string;
+  /** Defaults to Telangana. */
+  state?: string;
   /** Approximate road distance from the plant at Majeedpur, Shamirpet. */
   roadKm: number;
   route: string;
@@ -160,6 +162,44 @@ export const locations: Location[] = [
     ],
     classAdvice: "Village road culverts are mostly NP3. Crossings under NH-44 or roads used by sand and stone lorries should be NP4.",
     nearby: ["Jadcherla", "Shadnagar", "Devarakadra", "Nagarkurnool", "Wanaparthy", "Narayanpet"],
+    projectsSupplied: [],
+  },
+  {
+    slug: "vijayawada",
+    city: "Vijayawada",
+    district: "NTR",
+    state: "Andhra Pradesh",
+    roadKm: 310,
+    route: "Via the ORR and NH-65 through Suryapet and Kodad",
+    intro:
+      "Vijayawada is about 310 km from our plant, straight down NH-65, so we send full trailer loads and confirm the unloading point and crane before dispatch. Supplies into Andhra Pradesh are billed with IGST; send the site location on WhatsApp for a delivered price.",
+    buyers: ["Vijayawada Municipal Corporation works", "Irrigation contractors on Krishna delta canals", "NH and R&B road contractors", "Builders and layout developers around the city"],
+    uses: [
+      { title: "Canal crossings", description: "Culverts and outlets on the Krishna delta canal network around the city." },
+      { title: "Highway culverts", description: "Cross drainage on NH-65 and NH-16 widening and service roads." },
+      { title: "City storm drains", description: "Storm-water lines in low-lying colonies that flood in the monsoon." },
+    ],
+    classAdvice: "For a long haul, order the right class first time. Highway and lorry-route culverts are NP4; colony drains and canal crossings under farm traffic are usually NP3.",
+    nearby: ["Ibrahimpatnam", "Gannavaram", "Nandigama", "Jaggayyapeta", "Kondapalli", "Machilipatnam"],
+    projectsSupplied: [],
+  },
+  {
+    slug: "guntur",
+    city: "Guntur",
+    district: "Guntur",
+    state: "Andhra Pradesh",
+    roadKm: 340,
+    route: "Via the ORR and NH-65 to Vijayawada, then NH-16 to Guntur",
+    intro:
+      "Guntur and the Amaravati capital region are about 340 km from our plant via Vijayawada. Orders here are planned as full trailer loads, billed with IGST, with the unloading point and crane confirmed before the truck leaves.",
+    buyers: ["Amaravati capital region (APCRDA) contractors", "Guntur Municipal Corporation works", "Irrigation contractors on Krishna Western Delta canals", "R&B and Panchayat Raj road contractors"],
+    uses: [
+      { title: "Capital region infrastructure", description: "Storm-water drains and road crossings in new trunk roads and layouts around Amaravati." },
+      { title: "Delta irrigation", description: "Crossings and outlets on canals and drains of the Krishna Western Delta." },
+      { title: "Rural road culverts", description: "Culverts on district and village roads across the farm belt." },
+    ],
+    classAdvice: "Trunk roads and anywhere construction lorries run need NP4. Village roads, field drains and canal crossings with farm traffic are normally NP3 or NP2.",
+    nearby: ["Amaravati", "Mangalagiri", "Tadepalli", "Tenali", "Narasaraopet", "Sattenapalli"],
     projectsSupplied: [],
   },
 ];

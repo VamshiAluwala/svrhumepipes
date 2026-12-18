@@ -8,12 +8,12 @@ import { guides } from "@/data/guides";
 const updated = {
   home: "2026-11-10",
   te: "2026-10-20",
-  products: "2026-11-10",
-  about: "2026-11-10",
+  products: "2026-12-18",
+  about: "2026-12-18",
   gallery: "2026-10-20",
   contact: "2026-11-10",
-  locations: "2026-11-10",
-  guides: "2026-11-10",
+  locations: "2026-12-18",
+  guides: "2026-12-18",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

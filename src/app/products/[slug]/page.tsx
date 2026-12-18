@@ -28,8 +28,8 @@ export function generateMetadata({ params }: Params): Metadata {
   const p = getProduct(params.slug);
   if (!p) return {};
   return buildMetadata({
-    title: `${p.name} (Spun / Cement Pipes) - Hyderabad`,
-    description: `${p.name}: RCC spun and cement concrete pipes by SVR, Hyderabad. NP2, NP3 & NP4, 150-2200 mm, IS 458:2003. Price on request, delivery across Telangana.`,
+    title: `${p.name} 150-2200 mm | Factory Price`,
+    description: `Buy ${p.name} (spun cement pipes) direct from the factory in Shamirpet, Hyderabad. NP2, NP3, NP4, 150-2200 mm, IS 458:2003. Size chart, weights and a quote in 24 hours.`,
     path: `/products/${p.slug}`,
     keywords: [
       `${p.name.toLowerCase()} hyderabad`,

@@ -180,6 +180,113 @@ export const guides: Guide[] = [
     keywords: ["np3 vs np4 hume pipe", "np3 hume pipe", "np4 hume pipe", "np2 np3 np4 difference", "hume pipe class for culvert", "culvert pipe class", "road culvert hume pipe", "is 458 pipe classes", "hume pipe for road crossing"],
     updated: "2026-11-10",
   },
+  {
+    slug: "storm-water-drainage-pipes-telangana",
+    title: "Storm Water Drainage Pipes in Telangana",
+    description:
+      "RCC storm water drainage pipes for Telangana: which size and class to use, how they are laid, and where to buy them direct from the factory in Shamirpet, Hyderabad.",
+    answer:
+      "RCC hume pipes are the standard pipe for storm water drains in Telangana, made in NP2, NP3 and NP4 classes from 150 mm to 2200 mm. For colony and road side drains, 600-1200 mm NP3 pipes are the usual choice; use NP4 under main roads with heavy traffic or where the drain is buried deep.",
+    sections: [
+      {
+        heading: "Why RCC hume pipes for storm water",
+        list: [
+          "They carry large monsoon flows in a single line, up to 2200 mm diameter.",
+          "Spun concrete gives a smooth, dense inside surface, so silt and debris wash through.",
+          "They do not soften in heat or float in waterlogged trenches the way light plastic pipes can.",
+          "Steel reinforcement lets the same pipe line pass under colony roads and main roads by choosing NP3 or NP4.",
+        ],
+      },
+      {
+        heading: "Choosing size and class",
+        list: [
+          "Field channels and drains with no vehicles on top: NP2.",
+          "Colony drains, layout roads and road side drains with normal traffic: NP3, most often 600-1200 mm.",
+          "Crossings under main roads, highways and lorry routes, or drains deeper than about 3 m: NP4.",
+          "Always follow the size and class on the drawing from GHMC, the municipality or the department. If there is no drawing, send us the catchment and road details and we will advise.",
+        ],
+      },
+      {
+        heading: "Who buys storm water pipes",
+        paragraphs: [
+          "Municipal corporations and urban local bodies such as GHMC, HMDA layout developers, PWD and R&B contractors, gated communities and industrial parks all use RCC pipes for storm water lines and culverts.",
+        ],
+      },
+      {
+        heading: "Buying direct from the factory",
+        paragraphs: [
+          "SVR Hume Pipes makes RCC storm water drainage pipes at Majeedpur, Shamirpet, on the northern edge of Hyderabad, and delivers by trailer to any district in Telangana. Buying from the factory means one price for the pipe and transport, and every pipe is tested in our own lab before dispatch.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Where can I buy storm water drainage pipes in Telangana?",
+        a: "Direct from the manufacturer. SVR Hume Pipes makes RCC storm water pipes (NP2, NP3 and NP4, 150 mm to 2200 mm) at Shamirpet, Hyderabad, and delivers to any district in Telangana. Call +91 90145 01596 for a price.",
+      },
+      {
+        q: "Which class of hume pipe is used for storm water drains?",
+        a: "NP3 for most colony and road side drains, NP4 under heavy traffic or deep cover, and NP2 for drains with no vehicles on top.",
+      },
+      {
+        q: "What size of pipe is used for a colony storm drain?",
+        a: "Usually 600 mm to 1200 mm, depending on the area drained. The drawing from the local body gives the exact size.",
+      },
+    ],
+    keywords: ["storm water drainage pipe dealer in telangana", "storm water drainage pipes", "storm water drain pipe hyderabad", "rcc storm water pipes", "drainage pipe manufacturers telangana", "cement pipes for drainage", "hume pipe for storm water drain"],
+    updated: "2026-12-18",
+  },
+  {
+    slug: "collar-joint-vs-socket-spigot-hume-pipes",
+    title: "Collar Joint vs Socket and Spigot Hume Pipes",
+    description:
+      "The difference between collar joint and socket and spigot (rubber ring) hume pipes, how each joint is made, and which to choose for culverts, drains and sewers.",
+    answer:
+      "A collar joint joins two plain-ended hume pipes with a separate RCC collar, packed with tarred yarn and cement mortar. A socket and spigot joint has a bell (socket) cast on one end of the pipe, and the plain end (spigot) of the next pipe pushes into it over a rubber ring; it is faster to lay and seals better, so it is preferred for sewers.",
+    sections: [
+      {
+        heading: "Collar joint",
+        list: [
+          "Pipes have plain ends; a separate RCC collar is placed centrally over each joint.",
+          "The gap is caulked with tarred yarn and filled with stiff cement mortar, usually 1:2, then kept moist while it cures.",
+          "Common for culverts, storm water drains and irrigation crossings.",
+        ],
+      },
+      {
+        heading: "Socket and spigot joint",
+        list: [
+          "The socket is cast on the pipe itself, so no separate collar is needed.",
+          "A rubber ring is fitted on the spigot, lubricated, and the spigot is pushed fully into the socket with even force.",
+          "Faster to make, allows slight ground movement, and gives a tighter seal, which is why it is used for sewers.",
+          "Lay from the downstream end with the socket facing upstream.",
+        ],
+      },
+      {
+        heading: "Which one to choose",
+        list: [
+          "Culverts and storm water drains: collar joint is usual and economical.",
+          "Sewer lines, or where leakage must be kept out of the ground: socket and spigot with rubber rings.",
+          "If the tender or drawing names the joint type, follow it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a collar joint in hume pipes?",
+        a: "A separate RCC ring placed over the meeting point of two plain-ended pipes, sealed with tarred yarn and cement mortar.",
+      },
+      {
+        q: "What is used to pack a hume pipe collar joint?",
+        a: "Tarred yarn caulked into the gap, then stiff cement mortar, usually 1:2.",
+      },
+      {
+        q: "Do you supply both joint types?",
+        a: "Yes. Tell us the joint type with the size and class when you ask for a quote.",
+      },
+    ],
+    keywords: ["hume pipe collar joint", "collar joint hume pipe", "hume pipe joint", "hume pipe joint packing", "socket and spigot hume pipe", "hume pipe with collar", "collar joint in pipe", "rubber ring joint hume pipe"],
+    updated: "2026-12-18",
+  },
 ];
 
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);

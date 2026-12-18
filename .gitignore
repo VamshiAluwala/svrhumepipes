@@ -32,3 +32,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Personal email signature (not part of the website)
+email-signature/
+public/images/email/
+
+# Business documents, estimates and test reports (not part of the website)
+SVR_Documents */
+estimates/

@@ -270,14 +270,14 @@ export function faqSchema(faqs: { q: string; a: string }[]) {
   };
 }
 
-export function serviceSchema(name: string, description: string, area?: string) {
+export function serviceSchema(name: string, description: string, area?: string, state = "Telangana") {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: name,
     provider: { "@id": `${site.url}/#organization` },
     areaServed: area
-      ? { "@type": "City", name: area, containedInPlace: { "@type": "State", name: "Telangana" } }
+      ? { "@type": "City", name: area, containedInPlace: { "@type": "State", name: state } }
       : areaServed,
     description,
   };

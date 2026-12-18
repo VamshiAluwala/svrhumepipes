@@ -24,8 +24,8 @@ export function generateMetadata({ params }: Params): Metadata {
   const loc = getLocation(params.city);
   if (!loc) return {};
   return buildMetadata({
-    title: `Hume Pipes in ${loc.city} - RCC & Cement Pipes Supplier`,
-    description: `Hume pipes for ${loc.city}: RCC NP2/NP3/NP4 pipes, 150-2200 mm, IS 458:2003, trucked about ${loc.roadKm} km from our Shamirpet plant. Call 90145 01596.`,
+    title: `Hume Pipes in ${loc.city} | RCC Pipe Manufacturer`,
+    description: `RCC hume pipes for ${loc.city}, made at our Shamirpet factory about ${loc.roadKm} km away. NP2, NP3, NP4, 150-2200 mm, factory price. Quote in 24 hours: 90145 01596.`,
     path: `/hume-pipes/${loc.slug}`,
     keywords: [
       `hume pipes in ${loc.city.toLowerCase()}`,
@@ -36,6 +36,8 @@ export function generateMetadata({ params }: Params): Metadata {
       `cement pipes ${loc.city.toLowerCase()}`,
       `spun pipes ${loc.city.toLowerCase()}`,
       `hume pipes near ${loc.city.toLowerCase()}`,
+      `rcc pipe manufacturers in ${loc.city.toLowerCase()}`,
+      `hume pipe manufacturers in ${loc.city.toLowerCase()}`,
     ],
   });
 }
@@ -74,8 +76,9 @@ export default function LocationPage({ params }: Params) {
           breadcrumbSchema(crumbs),
           serviceSchema(
             `RCC Hume Pipe Supply in ${loc.city}`,
-            `Supply of RCC hume pipes (spun / cement concrete pipes) to IS 458:2003 to ${loc.city}, ${loc.district}, Telangana, about ${loc.roadKm} km by road from our Shamirpet plant.`,
-            loc.city
+            `Supply of RCC hume pipes (spun / cement concrete pipes) to IS 458:2003 to ${loc.city}, ${loc.district}, ${loc.state ?? "Telangana"}, about ${loc.roadKm} km by road from our Shamirpet plant.`,
+            loc.city,
+            loc.state
           ),
           faqSchema(faqs),
         ]}
