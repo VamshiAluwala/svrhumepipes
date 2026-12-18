@@ -98,7 +98,7 @@ export default function GuidePage({ params }: Params) {
             ))}
           </section>
 
-          <p className="mt-12 text-sm text-steel-500">Last updated {g.updated} by SVR Hume Pipes, Shamirpet, Hyderabad.</p>
+          <p className="mt-12 text-sm text-steel-500">Last updated {g.updated} by SVR Hume Pipes, Hyderabad.</p>
         </Container>
       </article>
       <CTASection />

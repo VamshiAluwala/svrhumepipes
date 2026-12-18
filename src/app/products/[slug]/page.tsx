@@ -29,7 +29,7 @@ export function generateMetadata({ params }: Params): Metadata {
   if (!p) return {};
   return buildMetadata({
     title: `${p.name} 150-2200 mm | Factory Price`,
-    description: `Buy ${p.name} (spun cement pipes) direct from the factory in Shamirpet, Hyderabad. NP2, NP3, NP4, 150-2200 mm, IS 458:2003. Size chart, weights and a quote in 24 hours.`,
+    description: `Buy ${p.name} direct from our Hyderabad factory. NP2, NP3, NP4, 150-2200 mm, IS 458:2003. Size chart, weights and a quote in 24 hours.`,
     path: `/products/${p.slug}`,
     keywords: [
       `${p.name.toLowerCase()} hyderabad`,

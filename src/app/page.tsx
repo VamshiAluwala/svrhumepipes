@@ -285,7 +285,7 @@ export default function HomePage() {
                 Sri Venkateshwara Hume Pipes was founded in <strong>2009</strong> with a
                 single vision: manufacture the toughest, most reliable RCC concrete
                 pipes India has ever seen. Fifteen years later, we operate a modern
-                spun-casting plant at Majeedpur, Shamirpet producing over{" "}
+                spun-casting plant in Hyderabad producing over{" "}
                 <strong>20,000 pipes annually</strong> across NP2, NP3 and NP4 classes.
               </p>
               <p>

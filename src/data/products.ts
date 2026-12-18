@@ -133,7 +133,7 @@ export const products: Product[] = [
     faqs: [
       {
         q: "Who makes RCC hume pipes to IS 458:2003 in Hyderabad?",
-        a: "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) manufactures RCC hume pipes to IS 458:2003 at its plant in Majeedpur, Shamirpet, north Hyderabad, and supplies government departments and private contractors across Telangana.",
+        a: "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) manufactures RCC hume pipes to IS 458:2003 at its plant in north Hyderabad, and supplies government departments and private contractors across Telangana.",
       },
       {
         q: "What is the difference between NP2, NP3 and NP4 hume pipes?",

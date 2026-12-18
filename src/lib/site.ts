@@ -3,7 +3,7 @@ export const site = {
   legalName: "Sri Venkateshwara Hume Pipes",
   tagline: "Telangana's Trusted Manufacturer of RCC Hume Pipes",
   description:
-    "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) manufactures RCC hume pipes to IS 458:2003 at its plant in Shamirpet, Hyderabad, Telangana. Serving PWD, Municipal, Irrigation and Infrastructure projects across South India.",
+    "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) manufactures RCC hume pipes to IS 458:2003 at its plant in Hyderabad, Telangana. Serving PWD, Municipal, Irrigation and Infrastructure projects across South India.",
   url: "https://svrhumepipes.com",
   domain: "svrhumepipes.com",
   email: "srinivasena9999@gmail.com",

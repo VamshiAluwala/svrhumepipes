@@ -11,7 +11,7 @@ import { MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icon
 export const metadata: Metadata = buildMetadata({
   title: "Contact Us - RCC Hume Pipes Enquiry",
   description:
-    "Contact SVR Hume Pipes, RCC hume pipe manufacturer at Majeedpur, Shamirpet, Hyderabad. Call +91 90145 01596, WhatsApp, or send your sizes for a quote. Directions and plant hours.",
+    "Contact SVR Hume Pipes, Hyderabad. Call or WhatsApp +91 90145 01596, or send your pipe sizes for a quote. Directions and plant hours.",
   path: "/contact",
   keywords: ["contact hume pipes hyderabad", "rcc pipes enquiry", "hume pipes phone number hyderabad"],
 });

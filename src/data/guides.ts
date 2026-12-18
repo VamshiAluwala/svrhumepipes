@@ -66,7 +66,7 @@ export const guides: Guide[] = [
           "Class (NP2, NP3, NP4): higher classes have thicker walls and more reinforcement, so they cost more for the same diameter.",
           "Joint type: collar-jointed (plain) pipes cost less than socket and spigot pipes with rubber rings.",
           "Quantity: full trailer loads are cheaper per metre than part loads.",
-          "Delivery distance: transport is charged on the distance from our Shamirpet plant to your site.",
+          "Delivery distance: transport is charged on the distance from our Hyderabad plant to your site.",
           "Unloading: hydra-crane unloading at site is quoted separately if you need it.",
           "Cement and steel prices: these move through the year, so quotes are valid for a limited period.",
           "Testing: third-party inspection or extra test certificates for tenders are quoted on request.",
@@ -184,7 +184,7 @@ export const guides: Guide[] = [
     slug: "storm-water-drainage-pipes-telangana",
     title: "Storm Water Drainage Pipes in Telangana",
     description:
-      "RCC storm water drainage pipes for Telangana: which size and class to use, how they are laid, and where to buy them direct from the factory in Shamirpet, Hyderabad.",
+      "RCC storm water drainage pipes for Telangana: which size and class to use, how they are laid, and where to buy them direct from our Hyderabad factory.",
     answer:
       "RCC hume pipes are the standard pipe for storm water drains in Telangana, made in NP2, NP3 and NP4 classes from 150 mm to 2200 mm. For colony and road side drains, 600-1200 mm NP3 pipes are the usual choice; use NP4 under main roads with heavy traffic or where the drain is buried deep.",
     sections: [
@@ -215,14 +215,14 @@ export const guides: Guide[] = [
       {
         heading: "Buying direct from the factory",
         paragraphs: [
-          "SVR Hume Pipes makes RCC storm water drainage pipes at Majeedpur, Shamirpet, on the northern edge of Hyderabad, and delivers by trailer to any district in Telangana. Buying from the factory means one price for the pipe and transport, and every pipe is tested in our own lab before dispatch.",
+          "SVR Hume Pipes makes RCC storm water drainage pipes on the northern edge of Hyderabad, and delivers by trailer to any district in Telangana. Buying from the factory means one price for the pipe and transport, and every pipe is tested in our own lab before dispatch.",
         ],
       },
     ],
     faqs: [
       {
         q: "Where can I buy storm water drainage pipes in Telangana?",
-        a: "Direct from the manufacturer. SVR Hume Pipes makes RCC storm water pipes (NP2, NP3 and NP4, 150 mm to 2200 mm) at Shamirpet, Hyderabad, and delivers to any district in Telangana. Call +91 90145 01596 for a price.",
+        a: "Direct from the manufacturer. SVR Hume Pipes makes RCC storm water pipes (NP2, NP3 and NP4, 150 mm to 2200 mm) in Hyderabad, and delivers to any district in Telangana. Call +91 90145 01596 for a price.",
       },
       {
         q: "Which class of hume pipe is used for storm water drains?",

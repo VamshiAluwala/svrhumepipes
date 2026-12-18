@@ -12,7 +12,7 @@ import { SpunPipe } from "@/components/SpunPipe";
 import { CheckIcon } from "@/components/Icons";
 
 export const metadata: Metadata = buildMetadata({
-  title: "RCC Hume Pipes & Spun Pipes - Sizes, Classes, Specs",
+  title: "Our Products - Hume Pipe Classes, Joints and Sizes",
   description:
     "RCC hume pipes (spun concrete / cement pipes) by SVR Hyderabad. NP2, NP3 & NP4, 150-2200 mm, IS 458:2003. Sizes, wall thickness and weights; price on request.",
   path: "/products",

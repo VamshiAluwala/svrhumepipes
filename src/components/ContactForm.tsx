@@ -79,19 +79,19 @@ export function ContactForm({ compact = false, productContext, heading, subheadi
       <input type="text" name="website" autoComplete="off" tabIndex={-1} className="hidden" aria-hidden />
 
       <div className={compact ? "space-y-4" : "grid gap-4 sm:grid-cols-2"}>
-        <Field label="Full Name *" name="name" placeholder="Your name" required />
-        <Field label="Phone Number *" name="phone" type="tel" placeholder="+91" required pattern="[0-9+\s-]{10,15}" />
+        <Field label="Full Name *" name="name" autoComplete="name" placeholder="Your name" required />
+        <Field label="Phone Number *" name="phone" type="tel" autoComplete="tel" placeholder="+91" required pattern="[0-9+\s-]{10,15}" />
       </div>
 
       <div className={compact ? "space-y-4" : "grid gap-4 sm:grid-cols-2"}>
-        <Field label="Email Address *" name="email" type="email" placeholder="you@company.com" required />
-        <Field label="Company Name" name="company" placeholder="Optional" />
+        <Field label="Email Address *" name="email" type="email" autoComplete="email" placeholder="you@company.com" required />
+        <Field label="Company Name" name="company" autoComplete="organization" placeholder="Optional" />
       </div>
 
-      <div>
-        <label className="block text-sm font-medium text-steel-700 mb-1.5">
+      <label className="block">
+        <span className="block text-sm font-medium text-steel-700 mb-1.5">
           Requirement / Message *
-        </label>
+        </span>
         <textarea
           name="message"
           required
@@ -99,7 +99,7 @@ export function ContactForm({ compact = false, productContext, heading, subheadi
           placeholder="E.g. Need 100 nos of 900 mm NP3 hume pipes at Kompally site, delivery in 15 days."
           className="w-full rounded-lg border border-ivory-300 bg-ivory-50 px-4 py-3 text-base sm:text-sm text-steel-900 placeholder-steel-400 focus:border-brand-600 focus:ring-2 focus:ring-brand-200 focus:outline-none transition"
         />
-      </div>
+      </label>
 
       {productContext && <input type="hidden" name="product" value={productContext} />}
 
@@ -129,14 +129,14 @@ function Field({
   ...props
 }: React.InputHTMLAttributes<HTMLInputElement> & { label: string }) {
   return (
-    <div>
-      <label className="block text-sm font-medium text-steel-700 mb-1.5">
+    <label className="block">
+      <span className="block text-sm font-medium text-steel-700 mb-1.5">
         {label}
-      </label>
+      </span>
       <input
         {...props}
         className="w-full rounded-lg border border-ivory-300 bg-ivory-50 px-4 py-3 text-base sm:text-sm text-steel-900 placeholder-steel-400 focus:border-brand-600 focus:ring-2 focus:ring-brand-200 focus:outline-none transition"
       />
-    </div>
+    </label>
   );
 }

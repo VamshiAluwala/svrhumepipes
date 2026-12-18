@@ -27,7 +27,7 @@ export const locations: Location[] = [
     roadKm: 40,
     route: "South on the Rajiv Rahadari (SH-1) through Shamirpet and Alwal, or via the ORR for the west and south of the city",
     intro:
-      "Our plant at Majeedpur, Shamirpet is on the northern edge of Hyderabad, so most city sites are a short trailer run away. Orders inside the ORR usually go out the same day they are loaded.",
+      "Our plant is on the northern edge of Hyderabad, so most city sites are a short trailer run away. Orders inside the ORR usually go out the same day they are loaded.",
     buyers: ["GHMC engineering wings", "HMWSSB sewer and water works", "HMDA layout development", "Private builders and gated communities"],
     uses: [
       { title: "Storm-water drains", description: "Replacing old drains and adding new lines in colonies that flood each monsoon, typically 600-1200 mm NP3." },
@@ -45,7 +45,7 @@ export const locations: Location[] = [
     roadKm: 32,
     route: "Straight down the Rajiv Rahadari via Thumkunta, Hakimpet and Bolarum",
     intro:
-      "Secunderabad is the closest large town to our Shamirpet plant, reached directly down the Rajiv Rahadari without entering central Hyderabad traffic. Contractors here often collect small quantities with their own vehicles.",
+      "Secunderabad is the closest large town to our plant, reached directly down the Rajiv Rahadari without entering central Hyderabad traffic. Contractors here often collect small quantities with their own vehicles.",
     buyers: ["Secunderabad Cantonment Board works", "Defence and railway contractors", "Builders in Bowenpally, Kompally and Alwal"],
     uses: [
       { title: "Cantonment drainage", description: "Road-side drains and nala crossings in cantonment areas, mostly 450-900 mm." },

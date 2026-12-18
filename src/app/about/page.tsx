@@ -15,7 +15,7 @@ import { CheckIcon, EyeIcon, TargetIcon } from "@/components/Icons";
 export const metadata: Metadata = buildMetadata({
   title: "About Us - Hume Pipe Manufacturer Since 2009",
   description:
-    "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) has made RCC hume pipes at Majeedpur, Shamirpet since 2009. ISO 9001 certified, in-house testing, supplying contractors across Telangana.",
+    "SVR Hume Pipes has made RCC hume pipes in Hyderabad since 2009. ISO 9001 certified, in-house testing, supplying contractors across Telangana.",
   path: "/about",
   keywords: ["about svr hume pipes", "hume pipes company hyderabad", "rcc pipe manufacturer telangana"],
 });
@@ -94,7 +94,7 @@ export default function AboutPage() {
               <p>
                 Founded in 2009, SVR Hume Pipes has grown from a single-mould workshop
                 into one of Hyderabad's most respected RCC hume pipes manufacturers. Our
-                plant at Majeedpur, Shamirpet (north Hyderabad) houses 6 spun-casting bays, a fully-equipped
+                plant in north Hyderabad houses 6 spun-casting bays, a fully-equipped
                 QC lab and dedicated curing tanks.
               </p>
               <p>

@@ -44,21 +44,21 @@ export function Footer() {
 
         <div className="col-span-2 lg:col-span-1">
           <h3 className="text-white font-serif text-lg font-semibold mb-2">Explore</h3>
-          <ul className="grid grid-cols-2 gap-x-6 gap-y-2.5 lg:grid-cols-1 text-sm text-ivory-200/80">
-            <li><Link href="/" className="hover:text-brand-400 transition">Home</Link></li>
-            <li><Link href="/about" className="hover:text-brand-400 transition">About Us</Link></li>
-            <li><Link href="/products" className="hover:text-brand-400 transition">Products</Link></li>
+          <ul className="grid grid-cols-2 gap-x-6 gap-y-0.5 lg:grid-cols-1 text-sm text-ivory-200/80">
+            <li><Link href="/" className="inline-block py-2 hover:text-brand-400 transition">Home</Link></li>
+            <li><Link href="/about" className="inline-block py-2 hover:text-brand-400 transition">About Us</Link></li>
+            <li><Link href="/products" className="inline-block py-2 hover:text-brand-400 transition">Products</Link></li>
             {products.map((p) => (
               <li key={p.slug}>
-                <Link href={`/products/${p.slug}`} className="hover:text-brand-400 transition">
+                <Link href={`/products/${p.slug}`} className="inline-block py-2 hover:text-brand-400 transition">
                   {p.name}
                 </Link>
               </li>
             ))}
-            <li><Link href="/guides" className="hover:text-brand-400 transition">Guides</Link></li>
-            <li><Link href="/gallery" className="hover:text-brand-400 transition">Gallery</Link></li>
-            <li><Link href="/contact" className="hover:text-brand-400 transition">Contact Us</Link></li>
-            <li><Link href="/te" className="hover:text-brand-400 transition">తెలుగు</Link></li>
+            <li><Link href="/guides" className="inline-block py-2 hover:text-brand-400 transition">Guides</Link></li>
+            <li><Link href="/gallery" className="inline-block py-2 hover:text-brand-400 transition">Gallery</Link></li>
+            <li><Link href="/contact" className="inline-block py-2 hover:text-brand-400 transition">Contact Us</Link></li>
+            <li><Link href="/te" className="inline-block py-2 hover:text-brand-400 transition">తెలుగు</Link></li>
           </ul>
         </div>
 
@@ -75,16 +75,16 @@ export function Footer() {
               </span>
             </li>
             <li className="flex gap-3">
-              <PhoneIcon className="h-4 w-4 mt-0.5 shrink-0 text-brand-400" />
-              <a href={telLink} className="hover:text-brand-400 transition">{site.phoneDisplay}</a>
+              <PhoneIcon className="h-4 w-4 mt-2.5 shrink-0 text-brand-400" />
+              <a href={telLink} className="inline-block py-2 hover:text-brand-400 transition">{site.phoneDisplay}</a>
             </li>
             <li className="flex gap-3">
-              <MailIcon className="h-4 w-4 mt-0.5 shrink-0 text-brand-400" />
-              <a href={`mailto:${site.email}`} className="hover:text-brand-400 transition break-all">{site.email}</a>
+              <MailIcon className="h-4 w-4 mt-2.5 shrink-0 text-brand-400" />
+              <a href={`mailto:${site.email}`} className="inline-block py-2 hover:text-brand-400 transition break-all">{site.email}</a>
             </li>
             <li className="flex gap-3">
-              <WhatsAppIcon className="h-4 w-4 mt-0.5 shrink-0 text-brand-400" />
-              <a href={whatsappLink()} className="hover:text-brand-400 transition" target="_blank" rel="noopener noreferrer">
+              <WhatsAppIcon className="h-4 w-4 mt-2.5 shrink-0 text-brand-400" />
+              <a href={whatsappLink()} className="inline-block py-2 hover:text-brand-400 transition" target="_blank" rel="noopener noreferrer">
                 WhatsApp Us
               </a>
             </li>
@@ -101,13 +101,13 @@ export function Footer() {
           <div className="text-sm font-semibold text-white mb-3">
             Areas We Serve
           </div>
-          <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs text-ivory-200/70">
+          <div className="flex flex-wrap gap-x-4 text-xs text-ivory-200/70">
             {locations.map((l) => (
               <Link
                 key={l.slug}
                 href={`/hume-pipes/${l.slug}`}
                 title={`Hume pipes in ${l.city}`}
-                className="hover:text-brand-400 transition"
+                className="inline-block py-2 hover:text-brand-400 transition"
               >
                 {l.city}
               </Link>

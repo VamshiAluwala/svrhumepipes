@@ -33,7 +33,7 @@ const galleryData: Record<string, GalleryItem[]> = {
     { title: "Hume Pipes: Site Dispatch", category: "Factory", variant: "pipes", src: "/images/Gallary1.jpeg" },
     { title: "Bulk Pipe Delivery", category: "Factory", variant: "pipes", src: "/images/Gallary2.jpeg" },
     { title: "Loaded Trailer: Site Supply", category: "Factory", variant: "pipes", src: "/images/Gallary3.jpeg" },
-    { title: "Factory Signage: Shamirpet Unit", category: "Factory", variant: "factory", src: "/images/Gallary10.jpeg" },
+    { title: "Factory Signage: Hyderabad Unit", category: "Factory", variant: "factory", src: "/images/Gallary10.jpeg" },
   ],
   Products: [
     { title: "RCC Hume Pipes: Stockyard", category: "Products", variant: "pipes", src: "/images/product-1.jpg" },
