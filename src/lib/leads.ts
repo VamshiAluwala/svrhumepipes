@@ -74,7 +74,7 @@ function renderEmailHtml(l: Lead) {
       </div>
     </div>
     <div style="padding:16px 24px;background:#fafafa;border-top:1px solid #e4e4e7;font-size:12px;color:#71717a;text-align:center">
-      Reply directly to this email to respond to the customer.
+      ${l.email ? "Reply directly to this email to respond to the customer." : "No email given. Call or WhatsApp the customer."}
     </div>
   </div>
 </body></html>`;
@@ -93,7 +93,7 @@ Received: ${l.receivedAt}
 
 Name:     ${l.name}
 Phone:    ${l.phone}
-Email:    ${l.email}
+Email:    ${l.email || "-"}
 Company:  ${l.company || "-"}
 Product:  ${l.product}
 Source:   ${l.source}
@@ -102,7 +102,7 @@ Came from: ${l.cameFrom}
 Requirement:
 ${l.message}
 
-Reply directly to this email to respond.`;
+${l.email ? "Reply directly to this email to respond." : "No email given. Call or WhatsApp the customer."}`;
 }
 
 function escape(s: string) {

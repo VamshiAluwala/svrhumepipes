@@ -6,7 +6,7 @@ export const site = {
     "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) manufactures RCC hume pipes to IS 458:2003 at its plant in Hyderabad, Telangana. Serving PWD, Municipal, Irrigation and Infrastructure projects across South India.",
   url: "https://svrhumepipes.com",
   domain: "svrhumepipes.com",
-  email: "srinivasena9999@gmail.com",
+  email: "svrhumepipes@gmail.com",
   phone: "+91-9014501596",
   phoneDisplay: "+91 90145 01596",
   whatsapp: "919014501596",

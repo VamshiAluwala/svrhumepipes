@@ -50,6 +50,27 @@ function read(): Touch | null {
   }
 }
 
+function fromGoogleAds(t: Touch | null) {
+  return !!t && t.source === "google" && (t.medium === "cpc" || t.medium === "paid" || !!t.gclid);
+}
+
+const AD_LINE = "I found you on Google Ads.";
+
+/** When an ad visitor taps any WhatsApp link, add AD_LINE to the ready-made message. Returns a cleanup. */
+export function markAdWhatsApp() {
+  const onClick = (e: MouseEvent) => {
+    const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[href*="wa.me/"]');
+    if (!a || !fromGoogleAds(read())) return;
+    const url = new URL(a.href);
+    const msg = url.searchParams.get("text") ?? "";
+    if (msg.includes(AD_LINE)) return;
+    // encodeURIComponent, not searchParams.set: WhatsApp can show "+" instead of spaces
+    a.href = `${url.origin}${url.pathname}?text=${encodeURIComponent(`${msg}\n\n${AD_LINE}`.trim())}`;
+  };
+  document.addEventListener("click", onClick, true);
+  return () => document.removeEventListener("click", onClick, true);
+}
+
 /** One readable line for the lead email / sheet / WhatsApp alert. */
 export function leadSource(): string {
   const t = read();

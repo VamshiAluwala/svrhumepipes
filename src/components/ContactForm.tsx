@@ -86,7 +86,7 @@ export function ContactForm({ compact = false, productContext, heading, subheadi
       </div>
 
       <div className={compact ? "space-y-4" : "grid gap-4 sm:grid-cols-2"}>
-        <Field label="Email Address *" name="email" type="email" autoComplete="email" placeholder="you@company.com" required />
+        <Field label="Email Address" name="email" type="email" autoComplete="email" placeholder="Optional" />
         <Field label="Company Name" name="company" autoComplete="organization" placeholder="Optional" />
       </div>
 
