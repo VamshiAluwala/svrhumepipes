@@ -34,6 +34,8 @@ export function ContactForm({ compact = false, productContext, heading, subheadi
       if (!res.ok) throw new Error("Failed to send");
       setStatus("success");
       window.gtag?.("event", "generate_lead", { form: "contact", page_path: location.pathname });
+      // Google Ads "Contact" conversion; call and WhatsApp taps are counted in layout.tsx
+      window.gtag?.("event", "conversion", { send_to: "AW-18524558246/SyRoCN3dgs8dEKanmYFF" });
       form.reset();
     } catch (err) {
       setStatus("error");

@@ -100,7 +100,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           strategy="afterInteractive"
         />
         <Script id="gtag-init" strategy="afterInteractive">
-          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EDHD5FBTS');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="wa.me/"]');if(a)gtag('event',a.href.indexOf('tel:')===0?'click_call':'click_whatsapp',{link_url:a.href,page_path:location.pathname});},true);`}
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EDHD5FBTS');gtag('config','AW-18524558246');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="wa.me/"]');if(a){gtag('event',a.href.indexOf('tel:')===0?'click_call':'click_whatsapp',{link_url:a.href,page_path:location.pathname});gtag('event','conversion',{send_to:'AW-18524558246/SyRoCN3dgs8dEKanmYFF'});}},true);`}
         </Script>
       </body>
     </html>
