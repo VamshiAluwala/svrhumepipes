@@ -39,6 +39,8 @@ export const site = {
   },
   social: {
     instagram: "https://www.instagram.com/svrhumepipes",
+    linkedin: "https://www.linkedin.com/company/svrhumepipes",
+    facebook: "https://www.facebook.com/svrhumepipes",
   },
   // Other listings of this business, used as schema.org sameAs so search and AI engines
   // connect them to one entity. Keep name, address and phone identical on all of them.

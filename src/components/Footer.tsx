@@ -4,7 +4,10 @@ import { site, telLink, whatsappLink } from "@/lib/site";
 import { products } from "@/data/products";
 import { locations } from "@/data/locations";
 import Image from "next/image";
-import { ClockIcon, InstagramIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "./Icons";
+import { ClockIcon, FacebookIcon, InstagramIcon, LinkedInIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "./Icons";
+
+const socialIcons = { instagram: InstagramIcon, linkedin: LinkedInIcon, facebook: FacebookIcon };
+const socialNames = { instagram: "Instagram", linkedin: "LinkedIn", facebook: "Facebook" };
 
 export function Footer() {
   return (
@@ -33,10 +36,10 @@ export function Footer() {
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={name}
+                aria-label={`SVR Hume Pipes on ${socialNames[name as keyof typeof socialNames]}`}
                 className="w-10 h-10 rounded-xl ring-1 ring-white/10 hover:bg-white/10 flex items-center justify-center text-ivory-200 hover:text-white text-xs font-bold uppercase transition"
               >
-                {name === "instagram" ? <InstagramIcon /> : name.slice(0, 2)}
+                {(() => { const Icon = socialIcons[name as keyof typeof socialIcons]; return <Icon />; })()}
               </a>
             ))}
           </div>
