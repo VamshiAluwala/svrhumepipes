@@ -59,7 +59,7 @@ export const whyChooseUs = [
   {
     title: "15+ Years Experience",
     description:
-      "Manufacturing hume pipes since 2009, trusted by 500+ contractors across South India.",
+      "Manufacturing hume pipes since 2009, trusted by 500+ contractors.",
     metric: "Since 2009",
   },
   {
@@ -77,7 +77,7 @@ export const whyChooseUs = [
   {
     title: "Fast Delivery",
     description:
-      "Own trailer fleet with hydra-crane unloading across Telangana, Andhra Pradesh and Karnataka.",
+      "Own trailer fleet with hydra-crane unloading across Telangana.",
     metric: "48 hr dispatch",
   },
   {
@@ -105,8 +105,8 @@ export const homeFaqs = [
     a: "We manufacture ISO-certified RCC hume pipes in NP2, NP3 and NP4 classes from 150 mm to 2200 mm diameter, in standard 2 m and 2.5 m lengths, with custom sizes and lengths available on request.",
   },
   {
-    q: "Do you supply hume pipes across Telangana and Andhra Pradesh?",
-    a: "Yes. From our plant in north Hyderabad we deliver across all districts of Telangana, Andhra Pradesh and Karnataka using our own trailer fleet with hydra-crane unloading.",
+    q: "Do you supply hume pipes outside Telangana?",
+    a: "No, we supply only in Telangana. From our plant in north Hyderabad we deliver to all districts of the state using our own trailer fleet with hydra-crane unloading.",
   },
   {
     q: "Where can I buy storm water drainage pipes in Telangana?",

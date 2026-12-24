@@ -36,6 +36,7 @@ export default function ContactPage() {
             Send us your requirement and we'll respond with a factory-direct quotation
             within 24 working hours. Or WhatsApp us for an instant reply.
           </p>
+          <p className="mt-4 font-semibold text-white">{site.serviceNote}</p>
         </Container>
       </section>
 

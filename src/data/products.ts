@@ -56,7 +56,7 @@ export const products: Product[] = [
     standard: "IS 458:2003",
     tagline: "ISO-certified NP2, NP3 and NP4 hume pipes manufactured in Hyderabad",
     description:
-      "SVR Hume Pipes manufactures high-strength Reinforced Cement Concrete (RCC) hume pipes conforming to IS 458:2003. Available in NP2, NP3 and NP4 classes with diameters from 150 mm to 2200 mm, our pipes are trusted by municipal corporations, PWD, irrigation departments and infrastructure contractors across Telangana and Andhra Pradesh.",
+      "SVR Hume Pipes manufactures high-strength Reinforced Cement Concrete (RCC) hume pipes conforming to IS 458:2003. Available in NP2, NP3 and NP4 classes with diameters from 150 mm to 2200 mm, our pipes are trusted by municipal corporations, PWD, irrigation departments and infrastructure contractors across Telangana.",
     hero: "/images/pipes.jpg",
     images: ["/images/pipes.jpg", "/images/product-1.jpg", "/images/product-2.jpg", "/images/Gallary4.jpeg"],
     features: [
@@ -145,7 +145,7 @@ export const products: Product[] = [
       },
       {
         q: "Do you deliver hume pipes across Hyderabad and Telangana?",
-        a: "Yes. We deliver to all districts of Telangana and Andhra Pradesh from our Hyderabad plant using our own trailer fleet, with hydra-crane unloading arranged on request.",
+        a: "Yes. We deliver to all districts of Telangana (we do not supply other states) from our Hyderabad plant using our own trailer fleet, with hydra-crane unloading arranged on request.",
       },
       {
         q: "What jointing options are available?",

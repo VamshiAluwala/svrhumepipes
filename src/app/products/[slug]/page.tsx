@@ -14,7 +14,7 @@ import {
   productSchema,
 } from "@/lib/schema";
 import { products, getProduct } from "@/data/products";
-import { telLink, whatsappLink } from "@/lib/site";
+import { site, telLink, whatsappLink } from "@/lib/site";
 import { SpunPipe } from "@/components/SpunPipe";
 import { ArrowIcon, CheckIcon, FactoryIcon, PhoneIcon, TruckIcon, WhatsAppIcon, ZapIcon } from "@/components/Icons";
 
@@ -102,6 +102,7 @@ export default function ProductPage({ params }: Params) {
                 <WhatsAppIcon className="h-5 w-5 text-[#25D366]" /> WhatsApp
               </a>
             </div>
+            <p className="mt-3 text-sm text-ivory-200/80">{site.serviceNote}</p>
           </div>
           <HeroImage
             alt={`${p.name} manufactured by SVR Hume Pipes Hyderabad`}
@@ -335,7 +336,7 @@ export default function ProductPage({ params }: Params) {
                 {[
                   { icon: <ZapIcon />, label: "Fast reply", value: "Quotation within 24 working hrs" },
                   { icon: <FactoryIcon />, label: "Direct from factory", value: "No middleman - best price" },
-                  { icon: <TruckIcon />, label: "Pan South India delivery", value: "Own trailer fleet with hydra unloading" },
+                  { icon: <TruckIcon />, label: "Delivery in Telangana only", value: "Own trailer fleet with hydra unloading" },
                 ].map((x) => (
                   <div key={x.label} className="flex gap-3 items-start p-4 rounded-lg bg-brand-50">
                     <div className="text-brand-700">{x.icon}</div>

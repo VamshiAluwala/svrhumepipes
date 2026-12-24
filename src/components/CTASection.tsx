@@ -21,7 +21,7 @@ export function CTASection() {
         </h2>
         <p className="max-w-2xl mx-auto text-ivory-200/80 text-lg mb-10">
           Get a factory-direct quotation for RCC hume pipes from Hyderabad's most trusted
-          heritage manufacturer. Fast dispatch across Telangana, AP and Karnataka.
+          heritage manufacturer. Fast dispatch to all districts of Telangana.
         </p>
         <div className="flex flex-col sm:flex-row justify-center gap-3">
           <Link
@@ -46,6 +46,7 @@ export function CTASection() {
             <WhatsAppIcon className="h-5 w-5 text-[#25D366]" /> WhatsApp
           </a>
         </div>
+        <p className="mt-4 text-sm text-ivory-200/80">{site.serviceNote}</p>
       </Container>
     </section>
   );

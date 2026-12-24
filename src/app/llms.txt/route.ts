@@ -19,7 +19,7 @@ ${site.legalName} is a manufacturer of RCC hume pipes in ${site.address.city}, $
 - Standard: IS 458:2003, ISO 9001 certified, in-house QC lab
 - Plant: ${site.address.street}, ${site.address.locality}, ${site.address.city} ${site.address.postalCode}, ${site.address.region}
 - Delivery: own trailer fleet with hydra-crane unloading, ${site.hours.weekdays.toLowerCase()}
-- Serves: all districts of Telangana (${site.telanganaDistricts.join(", ")}), plus Andhra Pradesh and Karnataka
+- Serves: all districts of Telangana (${site.telanganaDistricts.join(", ")}). Telangana only; no supply to other states
 - Phone / WhatsApp: ${site.phoneDisplay}
 - Email: ${site.email}
 

@@ -46,12 +46,12 @@ export default function AboutPage() {
               About Us · Since 2009
             </div>
             <h1 className="font-display text-4xl lg:text-5xl font-bold leading-tight">
-              Building South India's infrastructure, one pipe at a time
+              Building Telangana's infrastructure, one pipe at a time
             </h1>
             <p className="mt-4 text-ivory-200/80 text-lg">
               Sri Venkateshwara Hume Pipes (SVR) is a Hyderabad-based manufacturer of
               ISO-certified RCC hume pipes serving government, municipal and private
-              projects across Telangana, Andhra Pradesh and Karnataka since 2009.
+              projects across Telangana since 2009.
             </p>
           </div>
           <HeroImage alt="SVR Hume Pipes manufacturing facility" variant="factory" className="aspect-[4/3]" />
@@ -129,7 +129,7 @@ export default function AboutPage() {
             <div className="w-12 h-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-4"><EyeIcon /></div>
             <h2 className="font-display text-2xl font-bold text-steel-900 mb-3">Our Vision</h2>
             <p className="text-steel-700 leading-relaxed">
-              To be South India's most trusted precast concrete manufacturer, the
+              To be Telangana's most trusted precast concrete manufacturer, the
               default choice for every government body, municipal corporation and
               infrastructure contractor building the India of tomorrow.
             </p>

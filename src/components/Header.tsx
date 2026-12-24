@@ -44,7 +44,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-500 animate-pulse" />
             <span className="tracking-wider">
-              ISO 9001 Certified · IS 458:2003 · Serving India since 2009
+              ISO 9001 Certified · IS 458:2003 · Serving Telangana since 2009
             </span>
           </div>
           <div className="flex items-center gap-5 tracking-wide">

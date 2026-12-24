@@ -86,7 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           content={`${site.address.latitude}, ${site.address.longitude}`}
         />
       </head>
-      <body className="min-h-screen flex flex-col antialiased bg-ivory-100 text-steel-800 pb-[calc(4.25rem+env(safe-area-inset-bottom))] lg:pb-0">
+      <body className="min-h-screen flex flex-col antialiased bg-ivory-100 text-steel-800 pb-[calc(5.75rem+env(safe-area-inset-bottom))] lg:pb-0">
         <JsonLd
           data={[organizationSchema(), localBusinessSchema(), founderSchema(), websiteSchema()]}
         />

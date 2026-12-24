@@ -76,9 +76,8 @@ export default function LocationPage({ params }: Params) {
           breadcrumbSchema(crumbs),
           serviceSchema(
             `RCC Hume Pipe Supply in ${loc.city}`,
-            `Supply of RCC hume pipes (spun / cement concrete pipes) to IS 458:2003 to ${loc.city}, ${loc.district}, ${loc.state ?? "Telangana"}, about ${loc.roadKm} km by road from our Hyderabad plant.`,
-            loc.city,
-            loc.state
+            `Supply of RCC hume pipes (spun / cement concrete pipes) to IS 458:2003 to ${loc.city}, ${loc.district}, Telangana, about ${loc.roadKm} km by road from our Hyderabad plant.`,
+            loc.city
           ),
           faqSchema(faqs),
         ]}
@@ -128,6 +127,7 @@ export default function LocationPage({ params }: Params) {
                 >
                   <PhoneIcon /> Call {site.phoneDisplay} · open 24 hours
                 </a>
+                <p className="text-center text-sm text-ivory-200/80">{site.serviceNote}</p>
               </div>
             </div>
 

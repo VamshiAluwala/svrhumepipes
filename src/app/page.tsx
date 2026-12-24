@@ -67,7 +67,7 @@ export default function HomePage() {
           faqSchema(homeFaqs),
           serviceSchema(
             "RCC Hume Pipes Manufacturing & Supply",
-            "Manufacture and supply of ISO-certified RCC hume pipes (spun concrete / cement pipes) across all districts of Telangana, Andhra Pradesh and Karnataka."
+            "Manufacture and supply of ISO-certified RCC hume pipes (spun concrete / cement pipes) across all districts of Telangana."
           ),
         ]}
       />
@@ -149,6 +149,7 @@ export default function HomePage() {
               >
                 <PhoneIcon /> Call {site.phoneDisplay} · open 24 hours
               </a>
+              <p className="text-center text-sm text-ivory-200/80">{site.serviceNote}</p>
             </div>
           </div>
 
@@ -183,7 +184,7 @@ export default function HomePage() {
                 concrete (RCC) pipes</strong> used for storm-water drainage, sewerage,
                 road culverts and irrigation. <strong>SVR Hume Pipes (Sri Venkateshwara
                 Hume Pipes)</strong> is a Hyderabad-based manufacturer that has supplied
-                ISO-certified RCC hume pipes across Telangana and Andhra Pradesh since
+                ISO-certified RCC hume pipes across Telangana since
                 2009.
               </p>
               <p className="mt-4 text-steel-700 leading-relaxed">
@@ -211,7 +212,7 @@ export default function HomePage() {
                   ["Standard", "IS 458:2003 · ISO 9001 certified"],
                   ["Plant", `${site.address.street}, Hyderabad ${site.address.postalCode}`],
                   ["Delivery", "Own trailer fleet + hydra-crane · open 24×7"],
-                  ["Serves", "Telangana, Andhra Pradesh & Karnataka"],
+                  ["Serves", "All districts of Telangana only"],
                 ].map(([k, v]) => (
                   <li key={k} className="flex gap-3">
                     <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" />
@@ -465,7 +466,7 @@ export default function HomePage() {
         <Container className="relative">
           <SectionHeading
             eyebrow="Industries We Serve"
-            title="Powering South India's infrastructure"
+            title="Powering Telangana's infrastructure"
             subtitle="From municipal drains to national highways, trusted across 500+ major projects."
             light
           />
@@ -505,7 +506,7 @@ export default function HomePage() {
                 Recent projects
               </h2>
               <p className="mt-3 text-steel-700 max-w-xl">
-                A snapshot of major supply orders delivered across Telangana and AP in
+                A snapshot of major supply orders delivered across Telangana in
                 the last 24 months.
               </p>
             </div>

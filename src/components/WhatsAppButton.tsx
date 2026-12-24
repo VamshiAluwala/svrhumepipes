@@ -9,6 +9,7 @@ export function WhatsAppButton() {
     <>
       {/* Mobile: sticky Call + WhatsApp bar, ad traffic lands here, keep both actions one tap away */}
       <div className="lg:hidden fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 border-t border-steel-900/10 bg-white/90 px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] backdrop-blur-xl">
+        <p className="col-span-2 text-center text-xs font-medium text-steel-700">{site.serviceNote}</p>
         <a
           href={telLink}
           aria-label={`Call ${site.phoneDisplay}`}

@@ -3,7 +3,7 @@ import { classRanges } from "@/data/products";
 
 const sameAs = [...Object.values(site.social), ...site.profiles];
 
-// Telangana (state + all 33 districts), then the neighbouring states we deliver to.
+// Telangana (state + all 33 districts). We supply only inside Telangana.
 const areaServed = [
   { "@type": "State", name: "Telangana" },
   ...site.telanganaDistricts.map((d) => ({
@@ -11,8 +11,6 @@ const areaServed = [
     name: `${d} district`,
     containedInPlace: { "@type": "State", name: "Telangana" },
   })),
-  { "@type": "State", name: "Andhra Pradesh" },
-  { "@type": "State", name: "Karnataka" },
 ];
 
 const knowsAbout = [
@@ -270,14 +268,14 @@ export function faqSchema(faqs: { q: string; a: string }[]) {
   };
 }
 
-export function serviceSchema(name: string, description: string, area?: string, state = "Telangana") {
+export function serviceSchema(name: string, description: string, area?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: name,
     provider: { "@id": `${site.url}/#organization` },
     areaServed: area
-      ? { "@type": "City", name: area, containedInPlace: { "@type": "State", name: state } }
+      ? { "@type": "City", name: area, containedInPlace: { "@type": "State", name: "Telangana" } }
       : areaServed,
     description,
   };

@@ -16,6 +16,8 @@ const nextConfig = {
       { source: "/rcc-hume-pipes", destination: "/products/rcc-hume-pipes", permanent: true },
       { source: "/products/hume-pipes", destination: "/products/rcc-hume-pipes", permanent: true },
       { source: "/rcc-pipes", destination: "/products/rcc-hume-pipes", permanent: true },
+      // We supply only in Telangana; these two Andhra Pradesh pages were removed.
+      { source: "/hume-pipes/:city(vijayawada|guntur)", destination: "/products/rcc-hume-pipes", permanent: true },
       { source: "/product", destination: "/products", permanent: true },
       { source: "/services", destination: "/products", permanent: true },
     ];
