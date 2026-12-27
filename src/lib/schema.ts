@@ -129,13 +129,11 @@ export function localBusinessSchema() {
       "@type": "OfferCatalog",
       name: "RCC Hume Pipes (Spun / Cement Concrete Pipes)",
       itemListElement: (Object.keys(classLimits) as (keyof typeof classLimits)[]).map((cls) => ({
+        // No nested Product: Google rejects a Product without a price or reviews, and we quote on request
         "@type": "Offer",
-        itemOffered: {
-          "@type": "Product",
-          name: `${cls} RCC Hume Pipes`,
-          alternateName: [`${cls} RCC Pipes`, `${cls} Spun Pipes`, `${cls} Cement Pipes`],
-          description: `${cls} class spun-cast RCC hume pipes, ${classRange(cls)}, to IS 458:2003.`,
-        },
+        name: `${cls} RCC Hume Pipes`,
+        alternateName: [`${cls} RCC Pipes`, `${cls} Spun Pipes`, `${cls} Cement Pipes`],
+        description: `${cls} class spun-cast RCC hume pipes, ${classRange(cls)}, to IS 458:2003.`,
       })),
     },
   };
