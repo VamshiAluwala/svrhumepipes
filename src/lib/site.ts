@@ -13,7 +13,7 @@ export const site = {
   phoneDisplay: "+91 90145 01596",
   whatsapp: "919014501596",
   founded: "2009",
-  gst: "36AARFE2237K1JN",
+  gst: "36AARFV2237K1ZN",
   address: {
     // Same place as the visiting card / signage: Majeedpur (V), Shamirpet (M). Lalgadi Malakpet
     // is the post office (500101); use exactly this text on Google, JustDial, IndiaMART and the card.
