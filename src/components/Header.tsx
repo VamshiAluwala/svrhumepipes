@@ -7,7 +7,7 @@ import { useState, useEffect } from "react";
 import { Container } from "./Container";
 import { site, telLink, mailLink } from "@/lib/site";
 import { cn } from "@/lib/cn";
-import { captureSource, markAdWhatsApp } from "@/lib/attribution";
+import { captureSource, logTaps, markAdWhatsApp } from "@/lib/attribution";
 import { ArrowIcon, MailIcon, PhoneIcon } from "./Icons";
 
 const nav = [
@@ -28,6 +28,7 @@ export function Header() {
 
   useEffect(captureSource, []); // remember where this visitor came from (ad keyword, search...)
   useEffect(markAdWhatsApp, []); // ad visitors' WhatsApp messages say so
+  useEffect(logTaps, []); // email the owner on each call or WhatsApp tap
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);

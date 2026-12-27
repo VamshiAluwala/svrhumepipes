@@ -13,7 +13,34 @@ export type Lead = {
 // ─────────────────────────────────────────────────────────────
 // 1. EMAIL, via Resend (https://resend.com, 3,000/mo free)
 // ─────────────────────────────────────────────────────────────
-export async function sendEmail(lead: Lead) {
+export function sendEmail(lead: Lead) {
+  return postEmail({
+    ...(lead.email && { reply_to: lead.email }),
+    subject: `🔔 New SVR Lead · ${lead.name} · ${lead.product}`,
+    html: renderEmailHtml(lead),
+    text: renderEmailText(lead),
+  });
+}
+
+/** Someone tapped the phone number or WhatsApp on the website. Match the time with your call log. */
+export function sendTapEmail(tap: { kind: "call" | "whatsapp"; cameFrom: string; page: string }) {
+  const what = tap.kind === "call" ? "Call tap" : "WhatsApp tap";
+  const now = new Date();
+  const time = now.toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "2-digit" });
+  const date = now.toLocaleDateString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium" });
+  return postEmail({
+    subject: `${what} · ${time} · ${tap.cameFrom.split(" | ")[0]}`,
+    text: `${what} on svrhumepipes.com
+
+Time:      ${date}, ${time}
+Came from: ${tap.cameFrom}
+Page:      ${tap.page}
+
+A tap does not prove the call or message was completed. Match this time with your phone.`,
+  });
+}
+
+async function postEmail(mail: { subject: string; text: string; html?: string; reply_to?: string }) {
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.LEAD_EMAIL_TO;
   const from = process.env.LEAD_EMAIL_FROM ?? "SVR Leads <onboarding@resend.dev>";
@@ -26,14 +53,7 @@ export async function sendEmail(lead: Lead) {
         Authorization: `Bearer ${apiKey}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({
-        from,
-        to: to.split(",").map((s) => s.trim()),
-        ...(lead.email && { reply_to: lead.email }),
-        subject: `🔔 New SVR Lead · ${lead.name} · ${lead.product}`,
-        html: renderEmailHtml(lead),
-        text: renderEmailText(lead),
-      }),
+      body: JSON.stringify({ from, to: to.split(",").map((s) => s.trim()), ...mail }),
     });
     if (!res.ok) {
       const err = await res.text();

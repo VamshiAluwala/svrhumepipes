@@ -71,6 +71,27 @@ export function markAdWhatsApp() {
   return () => document.removeEventListener("click", onClick, true);
 }
 
+/** Email the owner when someone taps a phone or WhatsApp link: when, and where they came from. Returns a cleanup. */
+export function logTaps() {
+  const last: Record<string, number> = {};
+  const onClick = (e: MouseEvent) => {
+    const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[href^="tel:"],a[href*="wa.me/"]');
+    if (!a) return;
+    const kind = a.href.startsWith("tel:") ? "call" : "whatsapp";
+    if (Date.now() - (last[kind] ?? 0) < 60_000) return; // repeat taps within a minute are one contact
+    last[kind] = Date.now();
+    // keepalive: the request survives the phone switching to the dialler or WhatsApp
+    fetch("/api/tap", {
+      method: "POST",
+      keepalive: true,
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ kind, cameFrom: leadSource(), page: location.pathname }),
+    }).catch(() => {});
+  };
+  document.addEventListener("click", onClick, true);
+  return () => document.removeEventListener("click", onClick, true);
+}
+
 /** One readable line for the lead email / sheet / WhatsApp alert. */
 export function leadSource(): string {
   const t = read();
