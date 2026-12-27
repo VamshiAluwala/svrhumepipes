@@ -71,25 +71,66 @@ export function markAdWhatsApp() {
   return () => document.removeEventListener("click", onClick, true);
 }
 
-/** Email the owner when someone taps a phone or WhatsApp link: when, and where they came from. Returns a cleanup. */
+// Size the visitor checked in the estimator, until they contact us or it is reported.
+let checked = "";
+let contacted = false;
+
+/** The visitor changed the estimator. Reported only if they leave without contacting us. */
+export function noteEstimate(detail: string) {
+  if (!contacted) checked = detail;
+}
+
+/** The visitor called, opened WhatsApp or sent a form, so there is no lost price check to report. */
+export function markContacted() {
+  contacted = true;
+  checked = "";
+}
+
+/**
+ * Email the owner when someone taps a phone, WhatsApp or directions link, or checks a size and
+ * leaves without contacting: when, and where they came from. Returns a cleanup.
+ */
 export function logTaps() {
   const last: Record<string, number> = {};
-  const onClick = (e: MouseEvent) => {
-    const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[href^="tel:"],a[href*="wa.me/"]');
-    if (!a) return;
-    const kind = a.href.startsWith("tel:") ? "call" : "whatsapp";
-    if (Date.now() - (last[kind] ?? 0) < 60_000) return; // repeat taps within a minute are one contact
-    last[kind] = Date.now();
-    // keepalive: the request survives the phone switching to the dialler or WhatsApp
+  const send = (kind: string, detail?: string) => {
+    // keepalive: the request survives the phone switching to the dialler, WhatsApp or Maps
     fetch("/api/tap", {
       method: "POST",
       keepalive: true,
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ kind, cameFrom: leadSource(), page: location.pathname }),
+      body: JSON.stringify({ kind, detail, cameFrom: leadSource(), page: location.pathname }),
     }).catch(() => {});
   };
+  const onClick = (e: MouseEvent) => {
+    const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>(
+      'a[href^="tel:"],a[href*="wa.me/"],a[href*="google.com/maps"]'
+    );
+    if (!a) return;
+    const kind = a.href.startsWith("tel:") ? "call" : a.href.includes("wa.me/") ? "whatsapp" : "directions";
+    if (kind === "directions") window.gtag?.("event", "click_directions", { page_path: location.pathname });
+    else markContacted();
+    if (Date.now() - (last[kind] ?? 0) < 60_000) return; // repeat taps within a minute are one contact
+    last[kind] = Date.now();
+    send(kind);
+  };
+  // "hidden" is the last event phones reliably fire when a visitor closes or leaves the page
+  const onHide = () => {
+    if (document.visibilityState !== "hidden" || !checked) return;
+    try {
+      if (sessionStorage.getItem("svr_estimate")) return; // one email per visit
+      sessionStorage.setItem("svr_estimate", "1");
+    } catch {
+      // storage blocked: still report, "checked" is cleared below
+    }
+    send("estimate", checked);
+    checked = "";
+  };
   document.addEventListener("click", onClick, true);
-  return () => document.removeEventListener("click", onClick, true);
+  document.addEventListener("visibilitychange", onHide);
+  return () => {
+    document.removeEventListener("click", onClick, true);
+    document.removeEventListener("visibilitychange", onHide);
+  };
 }
 
 /** One readable line for the lead email / sheet / WhatsApp alert. */

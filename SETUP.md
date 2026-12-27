@@ -41,6 +41,10 @@ To send from `leads@svrhumepipes.com`:
 1. In Resend → *Domains* → add `svrhumepipes.com` → follow the DNS instructions (add 3 TXT/MX records at your domain registrar).
 2. Change `LEAD_EMAIL_FROM=SVR Leads <leads@svrhumepipes.com>` in `.env.local`.
 
+### Automatic thank-you email to customers
+
+Sent when the form has an email address. It stays off until `CUSTOMER_EMAIL_FROM` is set, for example `SVR Hume Pipes <enquiry@svrhumepipes.com>`. Verify `svrhumepipes.com` in Resend first (steps above).
+
 **Free tier limits:** 3,000 emails/month, 100/day — more than enough.
 
 ---

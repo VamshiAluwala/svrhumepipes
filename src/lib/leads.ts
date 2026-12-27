@@ -1,3 +1,6 @@
+import { renderReplyHtml, renderReplyText } from "./customerReply";
+import { site } from "./site";
+
 export type Lead = {
   receivedAt: string;
   name: string;
@@ -22,28 +25,63 @@ export function sendEmail(lead: Lead) {
   });
 }
 
-/** Someone tapped the phone number or WhatsApp on the website. Match the time with your call log. */
-export function sendTapEmail(tap: { kind: "call" | "whatsapp"; cameFrom: string; page: string }) {
-  const what = tap.kind === "call" ? "Call tap" : "WhatsApp tap";
+/**
+ * Thank-you email to a customer who gave an email address. Off until CUSTOMER_EMAIL_FROM is set:
+ * Resend delivers to other people only from a verified domain.
+ * ponytail: no per-address limit; add one if fake enquiries ever use up the daily email quota
+ */
+export async function sendCustomerReply(lead: Lead) {
+  const from = process.env.CUSTOMER_EMAIL_FROM;
+  if (!lead.email) return { ok: false, skipped: true, reason: "no customer email" };
+  if (!from) return { ok: false, skipped: true, reason: "no CUSTOMER_EMAIL_FROM" };
+  return postEmail({
+    from,
+    to: lead.email,
+    reply_to: site.email,
+    subject: "We received your enquiry | SVR Hume Pipes",
+    html: renderReplyHtml(lead.name),
+    text: renderReplyText(lead.name),
+  });
+}
+
+export const tapNames = {
+  call: "Call tap",
+  whatsapp: "WhatsApp tap",
+  directions: "Directions tap",
+  estimate: "Price check, no contact",
+} as const;
+export type TapKind = keyof typeof tapNames;
+
+const tapNotes: Record<TapKind, string> = {
+  call: "A tap does not prove the call or message was completed. Match this time with your phone.",
+  whatsapp: "A tap does not prove the call or message was completed. Match this time with your phone.",
+  directions: "This visitor opened your plant location in Google Maps. They may be planning a visit.",
+  estimate: "This visitor chose a size and left the page without calling, WhatsApp or the form. We do not know their name or number.",
+};
+
+/** A tap or price check on the website. Match the time with your call log. */
+export function sendTapEmail(tap: { kind: TapKind; cameFrom: string; page: string; detail?: string }) {
+  const what = tapNames[tap.kind];
   const now = new Date();
   const time = now.toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "2-digit" });
   const date = now.toLocaleDateString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium" });
   return postEmail({
     subject: `${what} · ${time} · ${tap.cameFrom.split(" | ")[0]}`,
     text: `${what} on svrhumepipes.com
-
+${tap.detail ? `\nChecked:   ${tap.detail}` : ""}
 Time:      ${date}, ${time}
 Came from: ${tap.cameFrom}
 Page:      ${tap.page}
 
-A tap does not prove the call or message was completed. Match this time with your phone.`,
+${tapNotes[tap.kind]}`,
   });
 }
 
-async function postEmail(mail: { subject: string; text: string; html?: string; reply_to?: string }) {
+/** Goes to the owner (LEAD_EMAIL_TO) unless "to" and "from" are given. */
+async function postEmail(mail: { subject: string; text: string; html?: string; reply_to?: string; to?: string; from?: string }) {
   const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.LEAD_EMAIL_TO;
-  const from = process.env.LEAD_EMAIL_FROM ?? "SVR Leads <onboarding@resend.dev>";
+  const to = mail.to ?? process.env.LEAD_EMAIL_TO;
+  const from = mail.from ?? process.env.LEAD_EMAIL_FROM ?? "SVR Leads <onboarding@resend.dev>";
   if (!apiKey || !to) return { ok: false, skipped: true, reason: "no RESEND config" };
 
   try {
@@ -53,7 +91,7 @@ async function postEmail(mail: { subject: string; text: string; html?: string; r
         Authorization: `Bearer ${apiKey}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ from, to: to.split(",").map((s) => s.trim()), ...mail }),
+      body: JSON.stringify({ ...mail, from, to: to.split(",").map((s) => s.trim()) }),
     });
     if (!res.ok) {
       const err = await res.text();
@@ -77,12 +115,12 @@ function renderEmailHtml(l: Lead) {
     </div>
     <div style="padding:24px">
       <table style="width:100%;border-collapse:collapse">
-        ${row("👤 Name", l.name)}
-        ${row("📞 Phone", `<a href="tel:${l.phone}" style="color:#0284c7">${l.phone}</a>`)}
-        ${row("✉ Email", l.email ? `<a href="mailto:${l.email}" style="color:#0284c7">${l.email}</a>` : "-")}
-        ${row("🏢 Company", l.company || "-")}
-        ${row("🔧 Product interest", l.product)}
-        ${row("📍 Source page", l.source)}
+        ${row("👤 Name", escape(l.name))}
+        ${row("📞 Phone", `<a href="tel:${escape(l.phone)}" style="color:#0284c7">${escape(l.phone)}</a>`)}
+        ${row("✉ Email", l.email ? `<a href="mailto:${escape(l.email)}" style="color:#0284c7">${escape(l.email)}</a>` : "-")}
+        ${row("🏢 Company", escape(l.company) || "-")}
+        ${row("🔧 Product interest", escape(l.product))}
+        ${row("📍 Source page", escape(l.source))}
         ${row("🎯 Came from", escape(l.cameFrom))}
       </table>
       <div style="margin-top:20px;padding:16px;background:#f4f4f5;border-left:4px solid #0284c7;border-radius:4px">
@@ -90,7 +128,7 @@ function renderEmailHtml(l: Lead) {
         <div style="white-space:pre-wrap;color:#18181b;line-height:1.6">${escape(l.message)}</div>
       </div>
       <div style="margin-top:24px;text-align:center">
-        <a href="https://wa.me/${l.phone.replace(/\D/g, "")}" style="display:inline-block;padding:12px 24px;background:#25D366;color:white;text-decoration:none;border-radius:6px;font-weight:600">💬 WhatsApp ${l.name}</a>
+        <a href="https://wa.me/${l.phone.replace(/\D/g, "")}" style="display:inline-block;padding:12px 24px;background:#25D366;color:white;text-decoration:none;border-radius:6px;font-weight:600">💬 WhatsApp ${escape(l.name)}</a>
       </div>
     </div>
     <div style="padding:16px 24px;background:#fafafa;border-top:1px solid #e4e4e7;font-size:12px;color:#71717a;text-align:center">

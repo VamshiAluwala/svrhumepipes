@@ -28,7 +28,7 @@ export function Header() {
 
   useEffect(captureSource, []); // remember where this visitor came from (ad keyword, search...)
   useEffect(markAdWhatsApp, []); // ad visitors' WhatsApp messages say so
-  useEffect(logTaps, []); // email the owner on each call or WhatsApp tap
+  useEffect(logTaps, []); // email the owner on call, WhatsApp and directions taps, and lost price checks
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);

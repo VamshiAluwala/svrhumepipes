@@ -1,10 +1,10 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { classLimits, products } from "@/data/products";
 import { site, telLink, whatsappLink } from "@/lib/site";
 import { PhoneIcon, WhatsAppIcon } from "./Icons";
-import { leadSource } from "@/lib/attribution";
+import { leadSource, noteEstimate } from "@/lib/attribution";
 
 const classes = ["NP2", "NP3", "NP4"] as const;
 type PipeClass = (typeof classes)[number];
@@ -52,6 +52,14 @@ export function SizeEstimator() {
       weightTotalT: (base.weightKg * f.weight * pipes) / 1000,
     };
   }, [cls, diameterMM, mode, qty, distanceM]);
+
+  // Only what the visitor picked: the values shown on page load are not a price check
+  const estimate = `${cls}, ${spec.diameterMM} mm, ${spec.pipes} pipes (about ${spec.lengthTotalM} m)`;
+  const shown = useRef(estimate);
+  useEffect(() => {
+    if (estimate !== shown.current) noteEstimate(estimate);
+    shown.current = estimate;
+  }, [estimate]);
 
   // Plain text only: WhatsApp Desktop/Web turn emoji in wa.me links into "?" boxes.
   // The phone field is optional: WhatsApp already shows the sender's number, but saving it

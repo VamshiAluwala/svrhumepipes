@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
-import { sendEmail, sendToSheet, sendWhatsApp, type Lead } from "@/lib/leads";
+import { sendCustomerReply, sendEmail, sendToSheet, sendWhatsApp, type Lead } from "@/lib/leads";
+import { sameSite } from "@/lib/sameSite";
 
 export const runtime = "nodejs";
 
@@ -59,6 +60,8 @@ export async function POST(req: Request) {
     sendEmail(lead),
     sendToSheet(lead),
     sendWhatsApp(lead),
+    // only for forms sent from our own pages, so the API cannot be used to email strangers
+    sameSite(req) ? sendCustomerReply(lead) : { ok: false, skipped: true, reason: "not from our site" },
   ]);
 
   // Always log so leads are recoverable from Vercel logs even if channels fail
@@ -70,6 +73,7 @@ export async function POST(req: Request) {
         email: settle(results[0]),
         sheet: settle(results[1]),
         whatsapp: settle(results[2]),
+        customerReply: settle(results[3]),
       },
     })
   );
