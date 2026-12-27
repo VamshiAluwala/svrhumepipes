@@ -26,8 +26,9 @@ export type Product = {
   faqs: { q: string; a: string }[];
 };
 
-// Diameter range we make in each class (matches the NP2/NP3/NP4 table on the home page).
-export const classRanges = { NP2: "150-1200 mm", NP3: "150-2200 mm", NP4: "300-2200 mm" } as const;
+// Smallest and largest diameter (mm) we make in each class. The home page table, schema and estimator all read this.
+export const classLimits = { NP2: [150, 600], NP3: [150, 2200], NP4: [1000, 2000] } as const;
+export const classRange = (cls: keyof typeof classLimits) => classLimits[cls].join("-") + " mm";
 
 const commonSizes: ProductSize[] = [
   { id: "150-2-np3", diameterMM: 150, lengthM: 2, wallThicknessMM: 25, weightKg: 76, class: "NP3" },
@@ -36,7 +37,6 @@ const commonSizes: ProductSize[] = [
   { id: "300-2.5-np3", diameterMM: 300, lengthM: 2.5, wallThicknessMM: 40, weightKg: 285, class: "NP3" },
   { id: "450-2.5-np3", diameterMM: 450, lengthM: 2.5, wallThicknessMM: 50, weightKg: 495, class: "NP3" },
   { id: "600-2.5-np3", diameterMM: 600, lengthM: 2.5, wallThicknessMM: 65, weightKg: 815, class: "NP3" },
-  { id: "750-2.5-np3", diameterMM: 750, lengthM: 2.5, wallThicknessMM: 75, weightKg: 1180, class: "NP3" },
   { id: "900-2.5-np3", diameterMM: 900, lengthM: 2.5, wallThicknessMM: 90, weightKg: 1670, class: "NP3" },
   { id: "1000-2.5-np3", diameterMM: 1000, lengthM: 2.5, wallThicknessMM: 100, weightKg: 2050, class: "NP3" },
   { id: "1200-2.5-np3", diameterMM: 1200, lengthM: 2.5, wallThicknessMM: 115, weightKg: 2820, class: "NP3" },
@@ -44,7 +44,7 @@ const commonSizes: ProductSize[] = [
   { id: "1600-2.5-np4", diameterMM: 1600, lengthM: 2.5, wallThicknessMM: 145, weightKg: 4780, class: "NP4" },
   { id: "1800-2.5-np4", diameterMM: 1800, lengthM: 2.5, wallThicknessMM: 160, weightKg: 6010, class: "NP4" },
   { id: "2000-2.5-np4", diameterMM: 2000, lengthM: 2.5, wallThicknessMM: 175, weightKg: 7400, class: "NP4" },
-  { id: "2200-2.5-np4", diameterMM: 2200, lengthM: 2.5, wallThicknessMM: 190, weightKg: 8930, class: "NP4" },
+  { id: "2200-2.5-np3", diameterMM: 2200, lengthM: 2.5, wallThicknessMM: 190, weightKg: 8930, class: "NP3" },
 ];
 
 export const products: Product[] = [
@@ -85,7 +85,6 @@ export const products: Product[] = [
       "Loading into rotating spun-casting mould",
       "Centrifugal spinning at controlled RPM for compaction",
       "De-moulding after initial set",
-      "Water curing for 28 days in curing tank",
       "Hydrostatic and 3-edge bearing tests (batch)",
       "Quality stamping, marking, dispatch",
     ],
@@ -141,7 +140,7 @@ export const products: Product[] = [
       },
       {
         q: "What sizes of RCC hume pipes do you manufacture?",
-        a: "We manufacture RCC hume pipes from 150 mm to 2200 mm internal diameter, in standard 2.5 m lengths. Custom sizes and lengths are made to order.",
+        a: "We manufacture RCC hume pipes from 150 mm to 2200 mm internal diameter: NP2 from 150 mm to 600 mm, NP3 from 150 mm to 2200 mm and NP4 from 1000 mm to 2000 mm. Standard length is 2.5 m. Custom sizes and lengths are made to order.",
       },
       {
         q: "Do you deliver hume pipes across Hyderabad and Telangana?",

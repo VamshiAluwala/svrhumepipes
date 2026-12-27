@@ -28,6 +28,7 @@ import {
 import { breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
 import { site, telLink, whatsappLink } from "@/lib/site";
 import { industries, whyChooseUs, homeFaqs } from "@/data/industries";
+import { classRange } from "@/data/products";
 
 // Bump this when the home page content is meaningfully updated (schema dateModified only).
 const LAST_UPDATED = "2026-11-10";
@@ -300,7 +301,7 @@ export default function HomePage() {
                 { k: "ISO 9001", v: "Certified" },
                 { k: "OPC 53 Grade", v: "Cement" },
                 { k: "Fe 500", v: "TMT Reinforcement" },
-                { k: "28-Day", v: "Water Cured" },
+                { k: "Since 2009", v: "Own Plant" },
               ].map((x) => (
                 <div key={x.k} className="border-l-2 border-brand-500 pl-4 py-1">
                   <div className="font-serif text-lg font-bold text-steel-900">{x.k}</div>
@@ -373,7 +374,7 @@ export default function HomePage() {
                   <td data-label="Best for" className="p-4 text-steel-700">
                     House connections, field &amp; cross drains, light-traffic drainage
                   </td>
-                  <td data-label="Typical sizes" className="p-4 text-steel-700">150-1200 mm</td>
+                  <td data-label="Typical sizes" className="p-4 text-steel-700">{classRange("NP2")}</td>
                 </tr>
                 <tr className="bg-ivory-50">
                   <td className="p-4 font-bold text-steel-900">
@@ -386,7 +387,7 @@ export default function HomePage() {
                   <td data-label="Best for" className="p-4 text-steel-700">
                     Road culverts, storm-water &amp; sewer lines under regular traffic
                   </td>
-                  <td data-label="Typical sizes" className="p-4 text-steel-700">150-2200 mm</td>
+                  <td data-label="Typical sizes" className="p-4 text-steel-700">{classRange("NP3")}</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-bold text-steel-900">NP4</td>
@@ -394,7 +395,7 @@ export default function HomePage() {
                   <td data-label="Best for" className="p-4 text-steel-700">
                     Highways, rail crossings, deep burial and high fill loads
                   </td>
-                  <td data-label="Typical sizes" className="p-4 text-steel-700">300-2200 mm</td>
+                  <td data-label="Typical sizes" className="p-4 text-steel-700">{classRange("NP4")}</td>
                 </tr>
               </tbody>
             </table>

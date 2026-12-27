@@ -158,6 +158,7 @@ export const guides: Guide[] = [
           "Shallow earth cover over the pipe, where wheel loads reach the pipe directly: NP4.",
           "Village, colony or layout road with cars, tractors and occasional lorries, and normal cover: NP3.",
           "Field channels and drains with no vehicles on top: NP2 is usually enough.",
+          "Sizes we make: NP2 from 150 mm to 600 mm, NP3 from 150 mm to 2200 mm, NP4 from 1000 mm to 2000 mm.",
         ],
       },
       {

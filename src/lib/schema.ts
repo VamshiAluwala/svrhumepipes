@@ -1,5 +1,5 @@
 import { site } from "./site";
-import { classRanges } from "@/data/products";
+import { classLimits, classRange } from "@/data/products";
 
 const sameAs = [...Object.values(site.social), ...site.profiles];
 
@@ -128,13 +128,13 @@ export function localBusinessSchema() {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "RCC Hume Pipes (Spun / Cement Concrete Pipes)",
-      itemListElement: (Object.keys(classRanges) as (keyof typeof classRanges)[]).map((cls) => ({
+      itemListElement: (Object.keys(classLimits) as (keyof typeof classLimits)[]).map((cls) => ({
         "@type": "Offer",
         itemOffered: {
           "@type": "Product",
           name: `${cls} RCC Hume Pipes`,
           alternateName: [`${cls} RCC Pipes`, `${cls} Spun Pipes`, `${cls} Cement Pipes`],
-          description: `${cls} class spun-cast RCC hume pipes, ${classRanges[cls]}, to IS 458:2003.`,
+          description: `${cls} class spun-cast RCC hume pipes, ${classRange(cls)}, to IS 458:2003.`,
         },
       })),
     },

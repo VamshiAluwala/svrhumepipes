@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { products } from "@/data/products";
+import { classLimits, products } from "@/data/products";
 import { site, telLink, whatsappLink } from "@/lib/site";
 import { PhoneIcon, WhatsAppIcon } from "./Icons";
 import { leadSource } from "@/lib/attribution";
@@ -23,6 +23,8 @@ const classFactor: Record<PipeClass, { weight: number }> = {
 };
 
 const diameters = Array.from(new Set(baseSizes.map((s) => s.diameterMM))).sort((a, b) => a - b);
+const sizesFor = (cls: PipeClass) =>
+  diameters.filter((d) => d >= classLimits[cls][0] && d <= classLimits[cls][1]);
 
 export function SizeEstimator() {
   const [cls, setCls] = useState<PipeClass>("NP3");
@@ -99,7 +101,12 @@ export function SizeEstimator() {
               <button
                 key={c}
                 type="button"
-                onClick={() => setCls(c)}
+                onClick={() => {
+                  // Keep the size if this class has it, else move to the nearest one we make
+                  const [min, max] = classLimits[c];
+                  setCls(c);
+                  setDiameterMM(Math.min(max, Math.max(min, diameterMM)));
+                }}
                 className={
                   "py-2 rounded-lg text-sm font-semibold border transition " +
                   (cls === c
@@ -123,7 +130,7 @@ export function SizeEstimator() {
             onChange={(e) => setDiameterMM(Number(e.target.value))}
             className="w-full rounded-lg px-3 py-2.5 border border-steel-300 bg-white text-base sm:text-sm font-semibold text-steel-900 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/10 outline-none"
           >
-            {diameters.map((d) => (
+            {sizesFor(cls).map((d) => (
               <option key={d} value={d}>
                 {d} mm
               </option>

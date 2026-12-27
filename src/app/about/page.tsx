@@ -94,8 +94,8 @@ export default function AboutPage() {
               <p>
                 Founded in 2009, SVR Hume Pipes has grown from a single-mould workshop
                 into one of Hyderabad's most respected RCC hume pipes manufacturers. Our
-                plant in north Hyderabad houses 6 spun-casting bays, a fully-equipped
-                QC lab and dedicated curing tanks.
+                plant in north Hyderabad houses 6 spun-casting bays and a
+                fully-equipped QC lab.
               </p>
               <p>
                 Every pipe we manufacture is designed to outperform site-cast concrete,
