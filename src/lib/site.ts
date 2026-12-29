@@ -16,12 +16,12 @@ export const site = {
   gst: "36AARFV2237K1ZN",
   address: {
     // Same place as the visiting card / signage: Majeedpur (V), Shamirpet (M). Lalgadi Malakpet
-    // is the post office (500101); use exactly this text on Google, JustDial, IndiaMART and the card.
+    // is the post office. PIN 500078 is on the ISO certificate and visiting card (owner confirmed 29 Dec 2026).
     street: "Majeedpur Village, Lalgadi Malakpet, Shamirpet Mandal",
     locality: "Medchal-Malkajgiri District",
     city: "Hyderabad",
     region: "Telangana",
-    postalCode: "500101",
+    postalCode: "500078",
     country: "IN",
     countryName: "India",
     plusCode: "JHM9+GW Lalgadi Malakpet, Telangana",
