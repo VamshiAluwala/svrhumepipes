@@ -16,16 +16,17 @@ ${site.legalName} is a manufacturer of RCC hume pipes in ${site.address.city}, $
 ## Key facts
 - Products: RCC hume pipes (spun concrete / cement pipes) in NP2, NP3 and NP4 classes, plain and socket & spigot
 - Sizes: 150 mm to 2200 mm internal diameter, standard 2 m and 2.5 m lengths
-- Standard: IS 458:2003, ISO 9001 certified, in-house QC lab
+- Standard: IS 458:2021, ISO 9001 certified, in-house QC lab
 - Plant: ${site.address.street}, ${site.address.locality}, ${site.address.city} ${site.address.postalCode}, ${site.address.region}
 - Delivery: own trailer fleet with hydra-crane unloading, ${site.hours.weekdays.toLowerCase()}
 - Serves: all districts of Telangana (${site.telanganaDistricts.join(", ")}). Telangana only; no supply to other states
-- Phone / WhatsApp: ${site.phoneDisplay}
+- Phone: ${site.phoneDisplay}
+- WhatsApp: ${site.whatsappDisplay}
 - Email: ${site.email}
 
 ## Pages
 - [Home](${site.url}/): overview, instant pipe estimator, FAQ
-- [RCC Hume Pipes](${site.url}/products/rcc-hume-pipes): sizes, wall thickness, weights, specifications
+- [RCC Hume Pipes](${site.url}/products/rcc-hume-pipes): sizes, lengths, weights, specifications
 - [Contact](${site.url}/contact): quotation enquiry
 - [తెలుగు](${site.url}/te): Telugu page
 ${locations.map((l) => `- [Hume pipes in ${l.city}](${site.url}/hume-pipes/${l.slug})`).join("\n")}

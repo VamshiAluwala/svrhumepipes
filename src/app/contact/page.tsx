@@ -11,7 +11,7 @@ import { MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icon
 export const metadata: Metadata = buildMetadata({
   title: "Contact Us - RCC Hume Pipes Enquiry",
   description:
-    "Contact SVR Hume Pipes, Hyderabad. Call or WhatsApp +91 90145 01596, or send your pipe sizes for a quote. Directions and plant hours.",
+    "Contact SVR Hume Pipes, Hyderabad. Call +91 90145 01596 or WhatsApp +91 94400 55286, or send your pipe sizes for a quote. Directions and plant hours.",
   path: "/contact",
   keywords: ["contact hume pipes hyderabad", "rcc pipes enquiry", "hume pipes phone number hyderabad"],
 });
@@ -84,9 +84,9 @@ export default function ContactPage() {
                 <WhatsAppIcon className="h-6 w-6" />
               </div>
               <div className="min-w-0">
-                <div className="text-sm text-steel-500">Chat instantly</div>
+                <div className="text-sm text-steel-500">WhatsApp us</div>
                 <div className="text-lg font-bold text-steel-900 group-hover:text-green-700">
-                  WhatsApp
+                  {site.whatsappDisplay}
                 </div>
                 <div className="text-xs text-steel-500 mt-1">Fastest response - try now</div>
               </div>

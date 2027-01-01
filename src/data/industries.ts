@@ -53,8 +53,8 @@ export const whyChooseUs = [
   {
     title: "ISO-Certified Quality",
     description:
-      "Every pipe conforms to IS 458:2003 and is made under our ISO 9001 quality system. Batch test certificates available.",
-    metric: "IS 458:2003",
+      "Every pipe conforms to IS 458:2021 and is made under our ISO 9001 quality system. Batch test certificates available.",
+    metric: "IS 458:2021",
   },
   {
     title: "15+ Years Experience",
@@ -98,7 +98,7 @@ export const stats = [
 export const homeFaqs = [
   {
     q: "Who manufactures IS 458 hume pipes in Hyderabad?",
-    a: "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) has manufactured RCC hume pipes to IS 458:2003 since 2009 at its plant in north Hyderabad. It makes NP2, NP3 and NP4 pipes from 150 mm to 2200 mm for government departments and private contractors.",
+    a: "SVR Hume Pipes (Sri Venkateshwara Hume Pipes) has manufactured RCC hume pipes to IS 458:2021 since 2009 at its plant in north Hyderabad. It makes NP2, NP3 and NP4 pipes from 150 mm to 2200 mm for government departments and private contractors.",
   },
   {
     q: "What types of hume pipes do you manufacture?",
@@ -114,11 +114,11 @@ export const homeFaqs = [
   },
   {
     q: "How can I get a quotation for hume pipes?",
-    a: "Call +91 90145 01596, WhatsApp, or fill the enquiry form on our contact page. We respond with a quotation within 24 working hours.",
+    a: "Call +91 90145 01596, WhatsApp +91 94400 55286, or fill the enquiry form on our contact page. We respond with a quotation within 24 working hours.",
   },
   {
     q: "Are your hume pipes quality certified?",
-    a: "Yes. All our RCC hume pipes are manufactured to IS 458:2003 under our ISO 9001 quality management system, with batch test certificates provided on request.",
+    a: "Yes. All our RCC hume pipes are manufactured to IS 458:2021 under our ISO 9001 quality management system, with batch test certificates provided on request.",
   },
   {
     q: "What is the minimum order quantity?",

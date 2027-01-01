@@ -53,7 +53,7 @@ export default function GuidePage({ params }: Params) {
               <table className="w-full text-left text-sm">
                 <thead className="bg-steel-900 text-white">
                   <tr>
-                    {["Diameter (mm)", "Class", "Length (m)", "Wall (mm)", "Weight (kg)", "Weight per m (kg)"].map((h) => (
+                    {["Diameter (mm)", "Class", "Length (m)", "Weight (kg)", "Weight per m (kg)"].map((h) => (
                       <th key={h} className="p-3 font-semibold whitespace-nowrap">{h}</th>
                     ))}
                   </tr>
@@ -64,7 +64,6 @@ export default function GuidePage({ params }: Params) {
                       <td className="p-3 font-semibold text-steel-900">{s.diameterMM}</td>
                       <td className="p-3">{s.class}</td>
                       <td className="p-3">{s.lengthM}</td>
-                      <td className="p-3">{s.wallThicknessMM}</td>
                       <td className="p-3">{s.weightKg}</td>
                       <td className="p-3">{Math.round(s.weightKg / s.lengthM)}</td>
                     </tr>

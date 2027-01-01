@@ -18,7 +18,7 @@ export const guides: Guide[] = [
     slug: "hume-pipe-size-weight-chart",
     title: "Hume Pipe Size and Weight Chart (150-2200 mm)",
     description:
-      "RCC hume pipe sizes, wall thickness, length and weight per pipe and per metre, 150 mm to 2200 mm, with the class we normally supply for each size.",
+      "RCC hume pipe sizes, length and weight per pipe and per metre, 150 mm to 2200 mm, with the class we normally supply for each size.",
     answer:
       "RCC hume pipes are made from 150 mm to 2200 mm internal diameter, in 2 m lengths for small sizes and 2.5 m lengths from 300 mm up. A 600 mm pipe weighs about 815 kg per 2.5 m length (about 326 kg per metre), and a 1200 mm pipe about 2820 kg (about 1128 kg per metre).",
     sizeTable: true,
@@ -48,7 +48,7 @@ export const guides: Guide[] = [
         a: "2.5 m for most sizes. Small diameters up to 250 mm are usually made in 2 m lengths.",
       },
     ],
-    keywords: ["hume pipe size chart", "hume pipe weight chart", "rcc pipe weight per metre", "hume pipe sizes in mm", "600 mm hume pipe weight", "1000 mm hume pipe weight", "1200 mm hume pipe weight", "hume pipe dimensions", "hume pipe wall thickness", "hume pipe length"],
+    keywords: ["hume pipe size chart", "hume pipe weight chart", "rcc pipe weight per metre", "hume pipe sizes in mm", "600 mm hume pipe weight", "1000 mm hume pipe weight", "1200 mm hume pipe weight", "hume pipe dimensions", "hume pipe length"],
     updated: "2026-11-10",
   },
   {
@@ -127,7 +127,7 @@ export const guides: Guide[] = [
     faqs: [
       {
         q: "Which IS code covers laying of hume pipes?",
-        a: "IS 783:1985, the code of practice for laying of concrete pipes. The pipes themselves are made to IS 458:2003.",
+        a: "IS 783:1985, the code of practice for laying of concrete pipes. The pipes themselves are made to IS 458:2021.",
       },
       {
         q: "Which way should the socket face?",
@@ -141,9 +141,9 @@ export const guides: Guide[] = [
     slug: "np3-vs-np4-hume-pipes-road-culverts",
     title: "NP3 vs NP4 Hume Pipes for Road Culverts",
     description:
-      "When to use NP3 and when to use NP4 hume pipes for road culverts, based on IS 458:2003 classes, traffic and earth cover.",
+      "When to use NP3 and when to use NP4 hume pipes for road culverts, based on IS 458:2021 classes, traffic and earth cover.",
     answer:
-      "Use NP4 for culverts under highways, main roads and anywhere heavy lorries cross, and use NP3 for village roads, colony roads and farm crossings with medium traffic. IS 458:2003 describes NP3 as medium-duty and NP4 as heavy-duty pipes for cross drainage and culverts.",
+      "Use NP4 for culverts under highways, main roads and anywhere heavy lorries cross, and use NP3 for village roads, colony roads and farm crossings with medium traffic. IS 458:2021 describes NP3 as medium-duty and NP4 as heavy-duty pipes for cross drainage and culverts.",
     sections: [
       {
         heading: "What changes between NP3 and NP4",
@@ -158,7 +158,7 @@ export const guides: Guide[] = [
           "Shallow earth cover over the pipe, where wheel loads reach the pipe directly: NP4.",
           "Village, colony or layout road with cars, tractors and occasional lorries, and normal cover: NP3.",
           "Field channels and drains with no vehicles on top: NP2 is usually enough.",
-          "Sizes we make: NP2 from 150 mm to 600 mm, NP3 from 150 mm to 2200 mm, NP4 from 1000 mm to 2000 mm.",
+          "Sizes we make: NP2 from 150 mm to 600 mm, NP3 from 150 mm to 2200 mm, NP4 from 900 mm to 2200 mm.",
         ],
       },
       {

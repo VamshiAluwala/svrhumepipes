@@ -45,7 +45,6 @@ export function SizeEstimator() {
       mode === "pipes" ? qty : Math.max(1, Math.ceil(distanceM / base.lengthM));
     return {
       diameterMM,
-      wallMM: base.wallThicknessMM,
       lengthM: base.lengthM,
       pipes,
       lengthTotalM: Math.round(pipes * base.lengthM),
@@ -71,7 +70,7 @@ export function SizeEstimator() {
     ...(site_.trim() ? [`Delivery site: ${site_.trim()}`] : []),
     ...(phoneOk ? [`Call back on: ${phone.trim()}`] : []),
     ...(name.trim() || site_.trim() || phoneOk ? [``] : []),
-    `Pipe class: ${cls} (IS 458:2003)`,
+    `Pipe class: ${cls} (IS 458:2021)`,
     `Diameter: ${spec.diameterMM} mm`,
     ...(mode === "distance"
       ? [`Distance: ${distanceM} m`, `Pipes needed: approx. ${spec.pipes} nos (${spec.lengthM} m each)`]
@@ -102,7 +101,7 @@ export function SizeEstimator() {
         {/* Class */}
         <div>
           <label className="text-xs font-semibold text-steel-700 mb-2 block">
-            Pipe Class · IS 458:2003
+            Pipe Class · IS 458:2021
           </label>
           <div className="grid grid-cols-3 gap-1.5">
             {classes.map((c) => (
@@ -146,7 +145,7 @@ export function SizeEstimator() {
           </select>
         </div>
 
-        <SizeToScale diameterMM={spec.diameterMM} wallMM={spec.wallMM} />
+        <SizeToScale diameterMM={spec.diameterMM} />
 
         {/* Estimate by: pipes or distance */}
         <div>
@@ -311,12 +310,12 @@ function Metric({
   );
 }
 
-// Selected pipe drawn to scale beside a 1.7 m person, 1 unit = 1 cm.
+// Selected pipe opening drawn to scale beside a 1.7 m person, 1 unit = 1 cm.
 // Circles are unit-radius and sized with transform so the change animates everywhere (Safari included).
-function SizeToScale({ diameterMM, wallMM }: { diameterMM: number; wallMM: number }) {
+function SizeToScale({ diameterMM }: { diameterMM: number }) {
   const ground = 236;
-  const rOut = (diameterMM + 2 * wallMM) / 20;
   const rIn = diameterMM / 20;
+  const rOut = rIn * 1.2; // outer ring is only a picture, not a wall thickness
   const cx = 66 + rOut;
   const t = (rad: number) => ({
     transform: `translate(${cx}px, ${ground - rOut}px) scale(${rad})`,
@@ -336,9 +335,9 @@ function SizeToScale({ diameterMM, wallMM }: { diameterMM: number; wallMM: numbe
       </svg>
       <div className="min-w-0 text-xs leading-relaxed text-steel-600">
         <div className="text-sm font-semibold text-steel-900">
-          {diameterMM} mm bore · {wallMM} mm wall
+          {diameterMM} mm inside diameter
         </div>
-        Shown to scale beside a 1.7&nbsp;m person
+        Opening shown to scale beside a 1.7&nbsp;m person
       </div>
     </div>
   );

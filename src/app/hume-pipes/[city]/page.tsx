@@ -65,7 +65,7 @@ export default function LocationPage({ params }: Params) {
     },
     {
       q: `How do I get a hume pipe price in ${loc.city}?`,
-      a: `Call ${site.phoneDisplay} or WhatsApp us with your diameter, class (NP2/NP3/NP4) and quantity for a ${loc.city}-delivered quotation within 24 working hours.`,
+      a: `Call ${site.phoneDisplay} or WhatsApp ${site.whatsappDisplay} with your diameter, class (NP2/NP3/NP4) and quantity for a ${loc.city}-delivered quotation within 24 working hours.`,
     },
   ];
 
@@ -76,7 +76,7 @@ export default function LocationPage({ params }: Params) {
           breadcrumbSchema(crumbs),
           serviceSchema(
             `RCC Hume Pipe Supply in ${loc.city}`,
-            `Supply of RCC hume pipes (spun / cement concrete pipes) to IS 458:2003 to ${loc.city}, ${loc.district}, Telangana, about ${loc.roadKm} km by road from our Hyderabad plant.`,
+            `Supply of RCC hume pipes (spun / cement concrete pipes) to IS 458:2021 to ${loc.city}, ${loc.district}, Telangana, about ${loc.roadKm} km by road from our Hyderabad plant.`,
             loc.city
           ),
           faqSchema(faqs),
@@ -94,7 +94,7 @@ export default function LocationPage({ params }: Params) {
             <div className="max-w-2xl lg:pt-2">
               <div className="inline-flex items-center gap-2 rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1 text-xs font-medium text-ivory-200/90 mb-5">
                 <span className="w-1.5 h-1.5 rounded-full bg-brand-400 animate-pulse" />
-                ISO 9001 · IS 458:2003 · {loc.district}
+                ISO 9001 · IS 458:2021 · {loc.district}
               </div>
               <h1 className="font-serif text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tightest">
                 Hume Pipes in{" "}

@@ -20,7 +20,7 @@ const knowsAbout = [
   "NP4 Hume Pipes",
   "Storm Water Drainage Pipes",
   "Sewer Pipes",
-  "IS 458:2003 Precast Concrete Pipes",
+  "IS 458:2021 Precast Concrete Pipes",
 ];
 
 export function organizationSchema() {
@@ -73,7 +73,7 @@ export function founderSchema() {
     url: `${site.url}/about`,
     telephone: site.phone,
     worksFor: { "@id": `${site.url}/#organization` },
-    knowsAbout: ["RCC hume pipes", "IS 458:2003", "Spun concrete pipe manufacturing"],
+    knowsAbout: ["RCC hume pipes", "IS 458:2021", "Spun concrete pipe manufacturing"],
   };
 }
 
@@ -133,7 +133,7 @@ export function localBusinessSchema() {
         "@type": "Offer",
         name: `${cls} RCC Hume Pipes`,
         alternateName: [`${cls} RCC Pipes`, `${cls} Spun Pipes`, `${cls} Cement Pipes`],
-        description: `${cls} class spun-cast RCC hume pipes, ${classRange(cls)}, to IS 458:2003.`,
+        description: `${cls} class spun-cast RCC hume pipes, ${classRange(cls)}, to IS 458:2021.`,
       })),
     },
   };

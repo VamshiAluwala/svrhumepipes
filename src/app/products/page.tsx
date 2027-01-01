@@ -14,7 +14,7 @@ import { CheckIcon } from "@/components/Icons";
 export const metadata: Metadata = buildMetadata({
   title: "Our Products - Hume Pipe Classes, Joints and Sizes",
   description:
-    "RCC hume pipes (spun concrete / cement pipes) by SVR Hyderabad. NP2, NP3 & NP4, 150-2200 mm, IS 458:2003. Sizes, wall thickness and weights; price on request.",
+    "RCC hume pipes (spun concrete / cement pipes) by SVR Hyderabad. NP2, NP3 & NP4, 150-2200 mm, IS 458:2021. Sizes, lengths and weights; price on request.",
   path: "/products",
   keywords: [
     "rcc hume pipes price hyderabad",
@@ -42,7 +42,7 @@ export default function ProductsPage() {
           </h1>
           <p className="max-w-2xl mx-auto text-ivory-200/80 text-lg">
             ISO-certified RCC hume pipes in NP2, NP3 and NP4 classes, 150 mm to 2200 mm
-            diameter, all manufactured to IS 458:2003 at our Hyderabad plant.
+            diameter, all manufactured to IS 458:2021 at our Hyderabad plant.
           </p>
         </Container>
       </section>
@@ -115,7 +115,6 @@ export default function ProductsPage() {
                 <tr className="bg-brand-700 text-white">
                   <th className="px-4 py-3 text-left">Diameter (mm)</th>
                   <th className="px-4 py-3 text-left">Length (m)</th>
-                  <th className="px-4 py-3 text-left">Wall Thickness (mm)</th>
                   <th className="px-4 py-3 text-left">Approx. Weight (kg)</th>
                   <th className="px-4 py-3 text-left">Class</th>
                 </tr>
@@ -125,7 +124,6 @@ export default function ProductsPage() {
                   <tr key={s.id} className="hover:bg-brand-50/50">
                     <td className="px-4 py-3 font-semibold">{s.diameterMM}</td>
                     <td className="px-4 py-3">{s.lengthM}</td>
-                    <td className="px-4 py-3">{s.wallThicknessMM}</td>
                     <td className="px-4 py-3">{s.weightKg}</td>
                     <td className="px-4 py-3">
                       <span className="rounded bg-brand-100 text-brand-800 px-2 py-0.5 text-xs font-bold">

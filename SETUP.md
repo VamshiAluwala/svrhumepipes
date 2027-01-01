@@ -103,7 +103,7 @@ If you edit the script code, click `Deploy` → `Manage deployments` → *edit* 
 
 ## 💬 Channel 3 — WhatsApp notification (CallMeBot)
 
-**Where it goes:** Your WhatsApp on **+91 99495 19444** — instant push notification whenever a lead comes in.
+**Where it goes:** Your WhatsApp on **+91 94400 55286** — instant push notification whenever a lead comes in.
 
 ### Setup (2 minutes, one-time)
 
@@ -116,7 +116,7 @@ If you edit the script code, click `Deploy` → `Manage deployments` → *edit* 
    > *API Activated for your phone number. Your APIKEY is 1234567*
 4. Paste that key into `.env.local`:
    ```
-   CALLMEBOT_PHONE=919949519444
+   CALLMEBOT_PHONE=919440055286
    CALLMEBOT_API_KEY=1234567
    ```
 5. Restart dev server. Submit a test enquiry → WhatsApp buzz within ~5 seconds.

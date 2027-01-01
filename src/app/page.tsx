@@ -36,7 +36,7 @@ const LAST_UPDATED = "2026-11-10";
 export const metadata: Metadata = buildMetadata({
   title: "Hume Pipes in Hyderabad - RCC, Spun & Cement Pipes",
   description:
-    "Hume pipe manufacturer in Hyderabad: RCC spun & cement pipes, NP2/NP3/NP4, 150-2200 mm, IS 458:2003. 24×7 delivery across Telangana. Call 90145 01596.",
+    "Hume pipe manufacturer in Hyderabad: RCC spun & cement pipes, NP2/NP3/NP4, 150-2200 mm, IS 458:2021. 24×7 delivery across Telangana. Call 90145 01596.",
   path: "/",
   languages: { "en-IN": "/", "te-IN": "/te", "x-default": "/" },
   keywords: [
@@ -61,7 +61,7 @@ export default function HomePage() {
             path: "/",
             name: "Hume Pipes in Hyderabad - RCC, Spun & Cement Pipes | SVR Hume Pipes",
             description:
-              "Hume pipe manufacturer in Hyderabad: RCC spun & cement pipes, NP2/NP3/NP4, 150-2200 mm, IS 458:2003. 24×7 delivery across Telangana. Call 90145 01596.",
+              "Hume pipe manufacturer in Hyderabad: RCC spun & cement pipes, NP2/NP3/NP4, 150-2200 mm, IS 458:2021. 24×7 delivery across Telangana. Call 90145 01596.",
             dateModified: LAST_UPDATED,
           }),
           breadcrumbSchema([{ name: "Home", path: "/" }]),
@@ -87,7 +87,7 @@ export default function HomePage() {
             <div className="inline-flex items-center gap-2 rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1 mb-5 lg:mb-6 backdrop-blur">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-400 animate-pulse" />
               <span className="text-xs font-medium text-ivory-200/90">
-                ISO 9001 Certified · IS 458:2003
+                ISO 9001 Certified · IS 458:2021
               </span>
             </div>
             <h1 className="font-serif text-[2.6rem] sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tightest">
@@ -99,7 +99,7 @@ export default function HomePage() {
             </h1>
             <p className="mt-4 lg:mt-5 text-base lg:text-lg text-ivory-200/85 leading-relaxed max-w-xl">
               <strong className="text-white">In short:</strong> SVR Hume Pipes manufactures
-              ISO-certified RCC hume pipes (NP2, NP3 &amp; NP4, 150-2200 mm, IS&nbsp;458:2003),
+              ISO-certified RCC hume pipes (NP2, NP3 &amp; NP4, 150-2200 mm, IS&nbsp;458:2021),
               delivered 24×7 across Telangana. Trusted by contractors and government
               departments for <strong className="text-white">15+ years</strong>.
             </p>
@@ -190,7 +190,7 @@ export default function HomePage() {
               </p>
               <p className="mt-4 text-steel-700 leading-relaxed">
                 <strong>Bottom line:</strong> if you need <strong>NP2, NP3 or NP4 hume
-                pipes from 150 mm to 2200 mm</strong> made to <strong>IS&nbsp;458:2003</strong>,
+                pipes from 150 mm to 2200 mm</strong> made to <strong>IS&nbsp;458:2021</strong>,
                 delivered with your own hydra-crane unloading and 24×7 dispatch, SVR is a
                 trusted local supplier.
               </p>
@@ -210,7 +210,7 @@ export default function HomePage() {
                 {[
                   ["Product", "RCC hume pipes: NP2, NP3 & NP4 (plain, socket & spigot)"],
                   ["Sizes", "150 mm to 2200 mm diameter"],
-                  ["Standard", "IS 458:2003 · ISO 9001 certified"],
+                  ["Standard", "IS 458:2021 · ISO 9001 certified"],
                   ["Plant", `${site.address.street}, Hyderabad ${site.address.postalCode}`],
                   ["Delivery", "Own trailer fleet + hydra-crane · open 24×7"],
                   ["Serves", "All districts of Telangana only"],
@@ -327,7 +327,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Our Catalogue"
             title="ISO-certified RCC Hume Pipes"
-            subtitle="Spun-cast RCC hume pipes from 150 mm to 2200 mm in NP2, NP3 and NP4 classes. Every pipe is manufactured to IS 458:2003 with in-house QC lab certification."
+            subtitle="Spun-cast RCC hume pipes from 150 mm to 2200 mm in NP2, NP3 and NP4 classes. Every pipe is manufactured to IS 458:2021 with in-house QC lab certification."
           />
           <div className="mt-14">
             <Reveal><ProductTabs /></Reveal>
@@ -351,7 +351,7 @@ export default function HomePage() {
               NP2 vs NP3 vs NP4 hume pipes: which class do you need?
             </h2>
             <p className="mt-4 text-steel-700 leading-relaxed">
-              All three are reinforced, non-pressure RCC hume pipes made to IS&nbsp;458:2003.
+              All three are reinforced, non-pressure RCC hume pipes made to IS&nbsp;458:2021.
               The difference is load-bearing strength. Choose the class from the traffic
               and burial load the pipe will carry.
             </p>
@@ -401,7 +401,7 @@ export default function HomePage() {
             </table>
           </div>
           <p className="mt-4 text-xs text-steel-500 leading-relaxed">
-            Exact 3-edge bearing strengths vary by diameter per the IS&nbsp;458:2003 load
+            Exact 3-edge bearing strengths vary by diameter per the IS&nbsp;458:2021 load
             tables. Not sure which class your project needs?{" "}
             <a href={telLink} className="text-brand-700 font-semibold border-b border-brand-500">
               Call {site.phoneDisplay}

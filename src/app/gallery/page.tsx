@@ -41,7 +41,7 @@ const galleryData: Record<string, GalleryItem[]> = {
     { title: "Spun Concrete Poles & Pipes", category: "Products", variant: "pipes", src: "/images/Gallary9.jpeg" },
     { title: "Large-diameter Hume Pipes", category: "Products", variant: "pipes", src: "/images/Gallary4.jpeg" },
     { title: "NP3 Hume Pipes", category: "Products", variant: "pipes", src: "/images/Gallary5.jpeg" },
-    { title: "SVR Hume Pipes: RCC Pipes (IS 458:2003)", category: "Products", variant: "pipes", src: "/images/Gallary11.jpeg", zoom: true },
+    { title: "SVR Hume Pipes: RCC Pipes (IS 458:2021)", category: "Products", variant: "pipes", src: "/images/Gallary11.jpeg", zoom: true },
   ],
 };
 

@@ -54,7 +54,7 @@ export function renderReplyText(name: string) {
 
 Thank you for contacting SVR Hume Pipes. We received your enquiry. Our team will contact you within 24 working hours with a quotation.
 
-If it is urgent, call or WhatsApp us on ${phone}. We are open 24 hours.
+If it is urgent, call ${phone} or WhatsApp ${site.whatsappDisplay.replace("+91 ", "")}. We are open 24 hours.
 
 To get your price faster, reply with:
 ${asks.map((a) => `- ${a}`).join("\n")}
